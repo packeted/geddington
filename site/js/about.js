@@ -2,7 +2,7 @@
 export const REPO = 'https://github.com/packeted/geddington';
 const HER = (k, t) => [t, 'https://her.northamptonshire.gov.uk/' + k], LB = (k, t) => [t, 'https://britishlistedbuildings.co.uk/' + k], GEO = (...L) => L.map(n => ['Photo ' + n, 'https://www.geograph.org.uk/photo/' + n]);
 export const ABOUT = [
-  'This is a model of Geddington that you can walk around, at four points in its history, with Boughton House nearby. It was made by Francis Wong with Anthropic’s Opus 5.6, in a weekend that crunched through about $300 of usage credits.',
+  'This is a model of Geddington that you can walk around, at four points in its history, with Boughton House nearby. It was made by Francis Wong with Anthropic’s Opus 5.6, in a weekend with 70 prompts for refinement and about $300 in usage credits.',
   'Buildings stand where OpenStreetMap puts them, and their heights come from a laser survey of the ground. For how they look, we used listed building records, photographs and Google Street View. Street View was only looked at. None of its pictures are used here, and nothing was measured from it.',
   'Where the evidence runs out we made a reasoned guess, and the labels say so. The people are stock figures dressed for each year. None is meant to be anyone real.'
 ];
