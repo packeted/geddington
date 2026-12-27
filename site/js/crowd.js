@@ -5,15 +5,15 @@ const V3 = THREE.Vector3, Q = THREE.Quaternion; export const PAL = { leather: [.
 export class Motion {
   static async load() { const [j, b] = await Promise.all([json('data/motion.json'), packed('data/motion-data.json')]); return new Motion(j, new Int16Array(b)); }
   constructor(j, d) { this.j = j; this.clips = j.clips; this.d = d; const N = d.length / 107; this.rows = N; this.data = {}; this.tex = {}; this.bind = j.bind; const W = 26 * 3, q = new Q(), v = new V3(), a = new V3();
-    for (const k of ['M', 'F', 'C']) { const B = j.bind[k].map(p => new V3(...p)), o = new Float32Array(W * N * 4), h = B[0].y, P = Array.from({ length: 26 }, () => new V3()), qs = Array.from({ length: 26 }, () => new Q());
+    for (const k of ['M', 'F', 'C']) { const B = j.bind[k].map(p => new V3(...p)), TH = Math.ceil(N / 8), o = new Float32Array(W * 8 * TH * 4), h = B[0].y, P = Array.from({ length: 26 }, () => new V3()), qs = Array.from({ length: 26 }, () => new Q());
       for (let f = 0; f < N; f++) { const r = f * 107, src = this.srcH(f); for (let b = 0; b < 26; b++) { qs[b].set(d[r + b * 4], d[r + b * 4 + 1], d[r + b * 4 + 2], d[r + b * 4 + 3]).normalize(); if (!b) P[0].set(d[r + 104], d[r + 105], d[r + 106]).multiplyScalar(1e-4 * h / src); else P[b].copy(B[b]).sub(B[j.parent[b]]).applyQuaternion(qs[j.parent[b]]).add(P[j.parent[b]]); const { x, y, z, w } = qs[b], at = (f * W + b * 3) * 4; v.copy(B[b]).applyQuaternion(qs[b]); a.copy(P[b]).sub(v); o.set([1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w), a.x, 2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w), a.y, 2 * (x * z - y * w), 2 * (y * z + x * w), 1 - 2 * (x * x + y * y), a.z], at); } }
-      const t = new THREE.DataTexture(o, W, N, THREE.RGBAFormat, THREE.FloatType); t.needsUpdate = true; this.data[k] = o; this.tex[k] = t; } }
+      const t = new THREE.DataTexture(o, W * 8, TH, THREE.RGBAFormat, THREE.FloatType); /* eight rows side by side: many phones refuse a picture more than 4096 or 8192 tall */ t.needsUpdate = true; this.data[k] = o; this.tex[k] = t; } }
   srcH(f) { if (!this.own) { this.own = []; for (const c of Object.values(this.clips)) for (let i = 0; i < c.n; i++) this.own[c.at + i] = this.bind[c.sex][0][1]; } return this.own[f]; }
   /** Where a bone is for a given skeleton and row; writes a Matrix4. */
   bone(sk, row, b, m) { const o = this.data[sk], a = (floor(row) * 78 + b * 3) * 4; return m.set(o[a], o[a + 1], o[a + 2], o[a + 3], o[a + 4], o[a + 5], o[a + 6], o[a + 7], o[a + 8], o[a + 9], o[a + 10], o[a + 11], 0, 0, 0, 1); }
 }
 const VD = `uniform highp sampler2D uBones;attribute vec4 skI,skW,ex,iP,iA,iT;varying vec4 vEx;varying vec2 vU;varying vec3 vB,vBn;flat varying vec4 vT;flat varying float vWet;
-mat4 bn(float r,float b){int y=int(r),x=int(b)*3;vec4 a=texelFetch(uBones,ivec2(x,y),0),c=texelFetch(uBones,ivec2(x+1,y),0),d=texelFetch(uBones,ivec2(x+2,y),0);return mat4(a.x,c.x,d.x,0.,a.y,c.y,d.y,0.,a.z,c.z,d.z,0.,a.w,c.w,d.w,1.);}
+mat4 bn(float r,float b){int y=int(r),x=int(b)*3+(y&7)*78;y>>=3;vec4 a=texelFetch(uBones,ivec2(x,y),0),c=texelFetch(uBones,ivec2(x+1,y),0),d=texelFetch(uBones,ivec2(x+2,y),0);return mat4(a.x,c.x,d.x,0.,a.y,c.y,d.y,0.,a.z,c.z,d.z,0.,a.w,c.w,d.w,1.);}
 mat4 pose(float r){return bn(r,skI.x)*skW.x+bn(r,skI.y)*skW.y+bn(r,skI.z)*skW.z+bn(r,skI.w)*skW.w;}`;
 const VN = `mat4 SK=pose(iA.x);if(iA.z>0.)SK=SK*(1.-iA.z)+pose(iA.y)*iA.z;float cy=cos(iP.w),sy=sin(iP.w);mat3 RY=mat3(cy,0.,-sy,0.,1.,0.,sy,0.,cy);vB=position;vBn=objectNormal;objectNormal=RY*normalize(mat3(SK)*objectNormal);`;
 const VM = VN.replace('mat4 SK=pose(iA.x);if(iA.z>0.)SK=SK*(1.-iA.z)+pose(iA.y)*iA.z;', 'mat4 SA=pose(iA.x),SB=SA;if(iA.x!=iA.y)SB=pose(iA.y);mat4 SK=SA*(1.-iA.z)+SB*iA.z;');

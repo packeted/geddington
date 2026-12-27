@@ -9,6 +9,7 @@ The MIT licence in `LICENSE` covers the code. The material below came from other
 | People, animals and their movements, from Microsoft Rocketbox, re-dressed for each year | `site/data/`, `site/tex/p_*`, `site/tex/a_*` | MIT, notice below |
 | Stone, brick, cloth and other surfaces, and skies, from [Poly Haven](https://polyhaven.com/license) | `site/tex/` | CC0 |
 | AgX colour curve, after Benjamin Wrensch's minimal version | `site/js/gfx.js` | MIT, notice below |
+| [meshoptimizer](https://github.com/zeux/meshoptimizer), which makes the lighter copies of far-away things | `site/js/vendor/` | MIT, notice below |
 
 `data/ASSETS.tsv` lists each downloaded file with its address and licence.
 
@@ -22,7 +23,9 @@ Microsoft Rocketbox: Copyright (c) 2020 Microsoft
 
 Minimal AgX: Copyright (c) 2024 Missing Deadlines (Benjamin Wrensch)
 
-Both are used under the MIT License:
+meshoptimizer: Copyright (c) 2016-2026 Arseny Kapoulkine
+
+All three are used under the MIT License:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
