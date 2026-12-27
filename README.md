@@ -16,7 +16,7 @@ npm start         # http://localhost:8135/
 
 ## Publish
 
-Cloudflare Workers Builds watches this repository. Every change to `main` is built with `npm run build` and deployed with `npm run deploy`. Other branches are not published; to get a public preview link for each branch, turn on preview builds in the Worker's build settings with `npm run preview` as the command.
+Cloudflare Workers Builds watches this repository. Every change to `main` is built with `npm run build` and deployed with `npm run deploy`. Other branches and pull requests are not built there: preview builds are off, because anyone can send a pull request to a public repository. To see a change before it is merged, run it on your own computer as above.
 
 northants.com, www.northants.com and northants.org redirect to northamptonshire.org. Those rules live in Cloudflare, under each domain's Redirect Rules.
 
