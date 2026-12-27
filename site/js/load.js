@@ -1,0 +1,22 @@
+// Fetching with real progress, and turning packed pictures into textures on the graphics card.
+import * as THREE from 'three';
+export const prog = { got: 0, want: 0, on: null }; const tick = () => prog.on?.(prog.got, prog.want);
+export async function bytes(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); if (!r.body?.getReader) return r.arrayBuffer(); const rd = r.body.getReader(), L = []; let n = 0; for (;;) { const { done, value } = await rd.read(); if (done) break; L.push(value); n += value.length; prog.got += value.length; tick(); } const o = new Uint8Array(n); let p = 0; for (const c of L) { o.set(c, p); p += c.length; } return o.buffer; }
+/** Numbers kept as gzip in base64 text, so every kind of visitor can be served them: a JSON list of pieces, each a whole number of bytes. */
+export async function packed(url) { const L = await json(url), P = L.map(s => Uint8Array.from(atob(s), c => c.charCodeAt(0))); return new Response(new Blob(P).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); }
+export const json = async (u) => JSON.parse(new TextDecoder().decode(await bytes(u)));
+export async function image(u, opt = {}) { const b = await bytes(u); return createImageBitmap(new Blob([b], { type: u.endsWith('.webp') ? 'image/webp' : u.endsWith('.png') ? 'image/png' : 'image/jpeg' }), { premultiplyAlpha: 'none', colorSpaceConversion: 'none', ...opt }); }
+export async function tex(u, o = {}) { const im = await image(u, { imageOrientation: o.flip ? 'flipY' : 'none' }), t = new THREE.Texture(im); t.flipY = false; t.wrapS = t.wrapT = o.clamp ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping; t.anisotropy = o.an ?? 8; t.colorSpace = o.srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; if (o.nomip) { t.generateMipmaps = false; t.minFilter = THREE.LinearFilter; } t.needsUpdate = true; return t; }
+const VS = 'out vec2 vUv;void main(){vUv=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}';
+/** Run a shader over a target (or one layer of an array). */
+export class Paint { constructor(r) { this.r = r; this.s = new THREE.Scene(); this.q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.q.frustumCulled = false; this.s.add(this.q); this.c = new THREE.Camera(); }
+  mat(fs, u) { return new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, uniforms: u, vertexShader: VS, fragmentShader: 'precision highp float;in vec2 vUv;layout(location=0) out vec4 o;' + fs, depthTest: false, depthWrite: false, blending: THREE.NoBlending }); }
+  run(m, rt, layer = 0) { const old = this.r.getRenderTarget(); this.q.material = m; this.r.setRenderTarget(rt, layer); this.r.render(this.s, this.c); this.r.setRenderTarget(old); } }
+/** Two texture arrays from packed sheets: colour with height, and normal xy, roughness, spare. */
+export async function sheets(paint, names, pre, size, an, extra) {
+  const mk = () => { const t = new THREE.WebGLArrayRenderTarget(size, size, names.length + (extra?.length || 0), { depthBuffer: false }); t.texture.wrapS = t.texture.wrapT = THREE.RepeatWrapping; t.texture.minFilter = THREE.LinearMipmapLinearFilter; t.texture.magFilter = THREE.LinearFilter; t.texture.anisotropy = an; t.texture.generateMipmaps = false; return t; }, A = mk(), B = mk(), u = { c: { value: null }, d: { value: null } };
+  const mA = paint.mat('uniform sampler2D c,d;void main(){vec2 v=vec2(vUv.x,1.-vUv.y);o=vec4(texture(c,v).rgb,texture(d,v*.5+.5).r);}', u), mB = paint.mat('uniform sampler2D c,d;void main(){vec2 v=vec2(vUv.x,1.-vUv.y);o=vec4(texture(d,v*.5).r,texture(d,v*.5+vec2(.5,0)).r,texture(d,v*.5+vec2(0,.5)).r,1.);}', u);
+  let left = names.length; await Promise.all(names.map(async (n, i) => { const [c, d] = await Promise.all([tex(`tex/${pre}c_${n}.webp`, { clamp: 1 }), tex(`tex/${pre}d_${n}.webp`, { clamp: 1, nomip: 1 })]); u.c.value = c; u.d.value = d; paint.run(mA, A, i); paint.run(mB, B, i); for (const t of [c, d]) { t.image.close?.(); t.dispose(); } left--; }));
+  extra?.forEach((e, k) => { const i = names.length + k; paint.run(paint.mat(e[0], {}), A, i); paint.run(paint.mat(e[1], {}), B, i); }); for (const t of [A, B]) { t.texture.generateMipmaps = true; t.texture.needsPMREMUpdate = false; const gl = paint.r.getContext(), p = paint.r.properties.get(t.texture); paint.r.state.bindTexture(gl.TEXTURE_2D_ARRAY, p.__webglTexture); gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.generateMipmap(gl.TEXTURE_2D_ARRAY); t.texture.generateMipmaps = false; }
+  return [A.texture, B.texture];
+}

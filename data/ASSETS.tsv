@@ -1,0 +1,674 @@
+source	licence	bytes	saved_as	url
+Poly Haven texture	CC0	2946775	tex/rustic_stone_wall_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall_02/rustic_stone_wall_02_diff_2k.jpg
+Poly Haven texture	CC0	4582694	tex/rustic_stone_wall_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall_02/rustic_stone_wall_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	2448349	tex/rustic_stone_wall_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall_02/rustic_stone_wall_02_arm_2k.jpg
+Poly Haven texture	CC0	1042295	tex/rustic_stone_wall_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall_02/rustic_stone_wall_02_disp_2k.jpg
+Poly Haven texture	CC0	2386019	tex/castle_wall_varriation_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_varriation/castle_wall_varriation_diff_2k.jpg
+Poly Haven texture	CC0	3537669	tex/castle_wall_varriation_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_varriation/castle_wall_varriation_nor_gl_2k.jpg
+Poly Haven texture	CC0	922380	tex/castle_wall_varriation_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_varriation/castle_wall_varriation_arm_2k.jpg
+Poly Haven texture	CC0	533905	tex/castle_wall_varriation_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_varriation/castle_wall_varriation_disp_2k.jpg
+Poly Haven texture	CC0	2445940	tex/white_sandstone_bricks_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_bricks_03/white_sandstone_bricks_03_diff_2k.jpg
+Poly Haven texture	CC0	2376166	tex/white_sandstone_bricks_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_bricks_03/white_sandstone_bricks_03_nor_gl_2k.jpg
+Poly Haven texture	CC0	615239	tex/white_sandstone_bricks_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_bricks_03/white_sandstone_bricks_03_arm_2k.jpg
+Poly Haven texture	CC0	509549	tex/white_sandstone_bricks_03_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_bricks_03/white_sandstone_bricks_03_disp_2k.jpg
+Poly Haven texture	CC0	3780151	tex/white_sandstone_blocks_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_diff_2k.jpg
+Poly Haven texture	CC0	3117994	tex/white_sandstone_blocks_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	2856173	tex/white_sandstone_blocks_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_arm_2k.jpg
+Poly Haven texture	CC0	846666	tex/white_sandstone_blocks_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_disp_2k.jpg
+Poly Haven texture	CC0	2302231	tex/sandstone_blocks_05_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_diff_2k.jpg
+Poly Haven texture	CC0	4187323	tex/sandstone_blocks_05_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_nor_gl_2k.jpg
+Poly Haven texture	CC0	562341	tex/sandstone_blocks_05_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_arm_2k.jpg
+Poly Haven texture	CC0	475957	tex/sandstone_blocks_05_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_disp_2k.jpg
+Poly Haven texture	CC0	1129500	tex/sandstone_blocks_08_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_diff_2k.jpg
+Poly Haven texture	CC0	954422	tex/sandstone_blocks_08_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_nor_gl_2k.jpg
+Poly Haven texture	CC0	310135	tex/sandstone_blocks_08_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_arm_2k.jpg
+Poly Haven texture	CC0	332686	tex/sandstone_blocks_08_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_disp_2k.jpg
+Poly Haven texture	CC0	3525377	tex/rustic_stone_wall_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_diff_2k.jpg
+Poly Haven texture	CC0	4739942	tex/rustic_stone_wall_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_nor_gl_2k.jpg
+Poly Haven texture	CC0	3108662	tex/rustic_stone_wall_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_arm_2k.jpg
+Poly Haven texture	CC0	815975	tex/rustic_stone_wall_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_disp_2k.jpg
+Poly Haven texture	CC0	2417935	tex/large_sandstone_blocks_01_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks_01/large_sandstone_blocks_01_diff_2k.jpg
+Poly Haven texture	CC0	3819684	tex/large_sandstone_blocks_01_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks_01/large_sandstone_blocks_01_nor_gl_2k.jpg
+Poly Haven texture	CC0	770109	tex/large_sandstone_blocks_01_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks_01/large_sandstone_blocks_01_arm_2k.jpg
+Poly Haven texture	CC0	463965	tex/large_sandstone_blocks_01_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/large_sandstone_blocks_01/large_sandstone_blocks_01_disp_2k.jpg
+Poly Haven texture	CC0	2381426	tex/castle_wall_slates_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_slates/castle_wall_slates_diff_2k.jpg
+Poly Haven texture	CC0	4054865	tex/castle_wall_slates_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_slates/castle_wall_slates_nor_gl_2k.jpg
+Poly Haven texture	CC0	1149678	tex/castle_wall_slates_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_slates/castle_wall_slates_arm_2k.jpg
+Poly Haven texture	CC0	568574	tex/castle_wall_slates_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_slates/castle_wall_slates_disp_2k.jpg
+Poly Haven texture	CC0	3225496	tex/thatch_roof_angled_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/thatch_roof_angled/thatch_roof_angled_diff_2k.jpg
+Poly Haven texture	CC0	5097746	tex/thatch_roof_angled_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/thatch_roof_angled/thatch_roof_angled_nor_gl_2k.jpg
+Poly Haven texture	CC0	3201145	tex/thatch_roof_angled_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/thatch_roof_angled/thatch_roof_angled_arm_2k.jpg
+Poly Haven texture	CC0	1340179	tex/thatch_roof_angled_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/thatch_roof_angled/thatch_roof_angled_disp_2k.jpg
+Poly Haven texture	CC0	2542280	tex/reed_roof_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_03/reed_roof_03_diff_2k.jpg
+Poly Haven texture	CC0	4740364	tex/reed_roof_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_03/reed_roof_03_nor_gl_2k.jpg
+Poly Haven texture	CC0	1097697	tex/reed_roof_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_03/reed_roof_03_arm_2k.jpg
+Poly Haven texture	CC0	632910	tex/reed_roof_03_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_03/reed_roof_03_disp_2k.jpg
+Poly Haven texture	CC0	2585643	tex/reed_roof_04_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_04/reed_roof_04_diff_2k.jpg
+Poly Haven texture	CC0	4381563	tex/reed_roof_04_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_04/reed_roof_04_nor_gl_2k.jpg
+Poly Haven texture	CC0	1049031	tex/reed_roof_04_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_04/reed_roof_04_arm_2k.jpg
+Poly Haven texture	CC0	706592	tex/reed_roof_04_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/reed_roof_04/reed_roof_04_disp_2k.jpg
+Poly Haven texture	CC0	1838933	tex/roof_slates_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_diff_2k.jpg
+Poly Haven texture	CC0	2919261	tex/roof_slates_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	788012	tex/roof_slates_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_arm_2k.jpg
+Poly Haven texture	CC0	510235	tex/roof_slates_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_disp_2k.jpg
+Poly Haven texture	CC0	2083015	tex/roof_slates_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_03/roof_slates_03_diff_2k.jpg
+Poly Haven texture	CC0	2741713	tex/roof_slates_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_03/roof_slates_03_nor_gl_2k.jpg
+Poly Haven texture	CC0	3128318	tex/roof_slates_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_03/roof_slates_03_arm_2k.jpg
+Poly Haven texture	CC0	588742	tex/roof_slates_03_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_03/roof_slates_03_disp_2k.jpg
+Poly Haven texture	CC0	2059711	tex/roof_09_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_diff_2k.jpg
+Poly Haven texture	CC0	1055465	tex/roof_09_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_nor_gl_2k.jpg
+Poly Haven texture	CC0	1059238	tex/roof_09_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_arm_2k.jpg
+Poly Haven texture	CC0	340947	tex/roof_09_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_disp_2k.jpg
+Poly Haven texture	CC0	1947858	tex/roof_07_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_07/roof_07_diff_2k.jpg
+Poly Haven texture	CC0	1155344	tex/roof_07_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_07/roof_07_nor_gl_2k.jpg
+Poly Haven texture	CC0	1083328	tex/roof_07_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_07/roof_07_arm_2k.jpg
+Poly Haven texture	CC0	394952	tex/roof_07_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_07/roof_07_disp_2k.jpg
+Poly Haven texture	CC0	4766204	tex/leafy_grass_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg
+Poly Haven texture	CC0	6047262	tex/leafy_grass_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg
+Poly Haven texture	CC0	4116600	tex/leafy_grass_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_arm_2k.jpg
+Poly Haven texture	CC0	2545281	tex/leafy_grass_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg
+Poly Haven texture	CC0	2788295	tex/grass_path_2_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_2/grass_path_2_diff_2k.jpg
+Poly Haven texture	CC0	2506245	tex/grass_path_2_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_2/grass_path_2_nor_gl_2k.jpg
+Poly Haven texture	CC0	759730	tex/grass_path_2_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_2/grass_path_2_arm_2k.jpg
+Poly Haven texture	CC0	554776	tex/grass_path_2_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_2/grass_path_2_disp_2k.jpg
+Poly Haven texture	CC0	2163682	tex/brown_mud_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_diff_2k.jpg
+Poly Haven texture	CC0	4234657	tex/brown_mud_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	1008909	tex/brown_mud_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_arm_2k.jpg
+Poly Haven texture	CC0	585864	tex/brown_mud_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_disp_2k.jpg
+Poly Haven texture	CC0	2133326	tex/brown_mud_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_diff_2k.jpg
+Poly Haven texture	CC0	3728131	tex/brown_mud_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_nor_gl_2k.jpg
+Poly Haven texture	CC0	1074767	tex/brown_mud_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_arm_2k.jpg
+Poly Haven texture	CC0	276662	tex/brown_mud_03_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_disp_2k.jpg
+Poly Haven texture	CC0	4539452	tex/brown_mud_leaves_01_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_diff_2k.jpg
+Poly Haven texture	CC0	5688696	tex/brown_mud_leaves_01_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_2k.jpg
+Poly Haven texture	CC0	3697743	tex/brown_mud_leaves_01_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_arm_2k.jpg
+Poly Haven texture	CC0	1788400	tex/brown_mud_leaves_01_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_disp_2k.jpg
+Poly Haven texture	CC0	1668009	tex/forest_leaves_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_diffuse_2k.jpg
+Poly Haven texture	CC0	2323898	tex/forest_leaves_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	1066850	tex/forest_leaves_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_arm_2k.jpg
+Poly Haven texture	CC0	332158	tex/forest_leaves_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_disp_2k.jpg
+Poly Haven texture	CC0	3075676	tex/asphalt_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg
+Poly Haven texture	CC0	4943950	tex/asphalt_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg
+Poly Haven texture	CC0	1299186	tex/asphalt_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg
+Poly Haven texture	CC0	1131595	tex/asphalt_02_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_disp_2k.jpg
+Poly Haven texture	CC0	2289909	tex/cobblestone_floor_08_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_08/cobblestone_floor_08_diff_2k.jpg
+Poly Haven texture	CC0	3948187	tex/cobblestone_floor_08_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_2k.jpg
+Poly Haven texture	CC0	805558	tex/cobblestone_floor_08_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_08/cobblestone_floor_08_arm_2k.jpg
+Poly Haven texture	CC0	537774	tex/cobblestone_floor_08_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_08/cobblestone_floor_08_disp_2k.jpg
+Poly Haven texture	CC0	2261344	tex/cobblestone_floor_04_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_diff_2k.jpg
+Poly Haven texture	CC0	2937425	tex/cobblestone_floor_04_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_nor_gl_2k.jpg
+Poly Haven texture	CC0	899913	tex/cobblestone_floor_04_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_arm_2k.jpg
+Poly Haven texture	CC0	523398	tex/cobblestone_floor_04_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_04/cobblestone_floor_04_disp_2k.jpg
+Poly Haven texture	CC0	4722246	tex/stony_dirt_path_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stony_dirt_path/stony_dirt_path_diff_2k.jpg
+Poly Haven texture	CC0	5855159	tex/stony_dirt_path_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stony_dirt_path/stony_dirt_path_nor_gl_2k.jpg
+Poly Haven texture	CC0	3472069	tex/stony_dirt_path_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stony_dirt_path/stony_dirt_path_arm_2k.jpg
+Poly Haven texture	CC0	2109557	tex/stony_dirt_path_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stony_dirt_path/stony_dirt_path_disp_2k.jpg
+Poly Haven texture	CC0	2223327	tex/rough_wood_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_diff_2k.jpg
+Poly Haven texture	CC0	2520021	tex/rough_wood_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_nor_gl_2k.jpg
+Poly Haven texture	CC0	575486	tex/rough_wood_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_arm_2k.jpg
+Poly Haven texture	CC0	418227	tex/rough_wood_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_disp_2k.jpg
+Poly Haven texture	CC0	2385451	tex/weathered_planks_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_diff_2k.jpg
+Poly Haven texture	CC0	3184832	tex/weathered_planks_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_nor_gl_2k.jpg
+Poly Haven texture	CC0	2296561	tex/weathered_planks_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_arm_2k.jpg
+Poly Haven texture	CC0	656603	tex/weathered_planks_disp.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_planks/weathered_planks_disp_2k.jpg
+Poly Haven texture	CC0	499843	tex/sandstone_blocks_04_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_04/sandstone_blocks_04_diff_1k.jpg
+Poly Haven texture	CC0	602750	tex/sandstone_blocks_04_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_04/sandstone_blocks_04_nor_gl_1k.jpg
+Poly Haven texture	CC0	198382	tex/sandstone_blocks_04_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_04/sandstone_blocks_04_arm_1k.jpg
+Poly Haven texture	CC0	354209	tex/clay_plaster_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_plaster/clay_plaster_diff_1k.jpg
+Poly Haven texture	CC0	784921	tex/clay_plaster_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_plaster/clay_plaster_nor_gl_1k.jpg
+Poly Haven texture	CC0	385592	tex/clay_plaster_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_plaster/clay_plaster_arm_1k.jpg
+Poly Haven texture	CC0	726568	tex/white_rough_plaster_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_diff_1k.jpg
+Poly Haven texture	CC0	814762	tex/white_rough_plaster_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_nor_gl_1k.jpg
+Poly Haven texture	CC0	161450	tex/white_rough_plaster_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_arm_1k.jpg
+Poly Haven texture	CC0	33074	tex/beige_wall_001_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_001/beige_wall_001_diff_1k.jpg
+Poly Haven texture	CC0	153434	tex/beige_wall_001_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_001/beige_wall_001_nor_gl_1k.jpg
+Poly Haven texture	CC0	87358	tex/beige_wall_001_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_001/beige_wall_001_arm_1k.jpg
+Poly Haven texture	CC0	919324	tex/mixed_brick_wall_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_diff_1k.jpg
+Poly Haven texture	CC0	1155142	tex/mixed_brick_wall_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_nor_gl_1k.jpg
+Poly Haven texture	CC0	832956	tex/mixed_brick_wall_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_arm_1k.jpg
+Poly Haven texture	CC0	694500	tex/red_brick_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg
+Poly Haven texture	CC0	955430	tex/red_brick_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg
+Poly Haven texture	CC0	162734	tex/red_brick_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_arm_1k.jpg
+Poly Haven texture	CC0	924550	tex/church_bricks_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/church_bricks_02/church_bricks_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	261147	tex/church_bricks_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/church_bricks_02/church_bricks_02_arm_1k.jpg
+Poly Haven texture	CC0	402212	tex/grey_roof_tiles_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_diff_1k.jpg
+Poly Haven texture	CC0	570336	tex/grey_roof_tiles_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	174316	tex/grey_roof_tiles_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_arm_1k.jpg
+Poly Haven texture	CC0	970368	tex/clay_roof_tiles_03_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_03/clay_roof_tiles_03_diff_1k.jpg
+Poly Haven texture	CC0	974757	tex/clay_roof_tiles_03_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_03/clay_roof_tiles_03_nor_gl_1k.jpg
+Poly Haven texture	CC0	620705	tex/clay_roof_tiles_03_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_03/clay_roof_tiles_03_arm_1k.jpg
+Poly Haven texture	CC0	747216	tex/medieval_wood_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_wood/medieval_wood_diff_1k.jpg
+Poly Haven texture	CC0	827061	tex/medieval_wood_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_wood/medieval_wood_nor_gl_1k.jpg
+Poly Haven texture	CC0	170315	tex/medieval_wood_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_wood/medieval_wood_arm_1k.jpg
+Poly Haven texture	CC0	701221	tex/dark_wooden_planks_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wooden_planks/dark_wooden_planks_diff_1k.jpg
+Poly Haven texture	CC0	658444	tex/dark_wooden_planks_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wooden_planks/dark_wooden_planks_nor_gl_1k.jpg
+Poly Haven texture	CC0	777830	tex/dark_wooden_planks_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wooden_planks/dark_wooden_planks_arm_1k.jpg
+Poly Haven texture	CC0	646551	tex/grass_path_3_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_diff_1k.jpg
+Poly Haven texture	CC0	829401	tex/grass_path_3_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_nor_gl_1k.jpg
+Poly Haven texture	CC0	347886	tex/grass_path_3_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_arm_1k.jpg
+Poly Haven texture	CC0	955945	tex/sparse_grass_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_diff_1k.jpg
+Poly Haven texture	CC0	1440314	tex/sparse_grass_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_nor_gl_1k.jpg
+Poly Haven texture	CC0	978007	tex/sparse_grass_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_arm_1k.jpg
+Poly Haven texture	CC0	1138384	tex/withered_grass_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/withered_grass/withered_grass_diff_1k.jpg
+Poly Haven texture	CC0	1472149	tex/withered_grass_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/withered_grass/withered_grass_nor_gl_1k.jpg
+Poly Haven texture	CC0	1109845	tex/withered_grass_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/withered_grass/withered_grass_arm_1k.jpg
+Poly Haven texture	CC0	717431	tex/muddy_tracks_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/muddy_tracks/muddy_tracks_diff_1k.jpg
+Poly Haven texture	CC0	1311155	tex/muddy_tracks_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/muddy_tracks/muddy_tracks_nor_gl_1k.jpg
+Poly Haven texture	CC0	998069	tex/muddy_tracks_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/muddy_tracks/muddy_tracks_arm_1k.jpg
+Poly Haven texture	CC0	1189854	tex/winter_leaves_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/winter_leaves/winter_leaves_diff_1k.jpg
+Poly Haven texture	CC0	1468832	tex/winter_leaves_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/winter_leaves/winter_leaves_nor_gl_1k.jpg
+Poly Haven texture	CC0	1064379	tex/winter_leaves_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/winter_leaves/winter_leaves_arm_1k.jpg
+Poly Haven texture	CC0	735837	tex/farm_soil_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_soil/farm_soil_diff_1k.jpg
+Poly Haven texture	CC0	1541114	tex/farm_soil_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_soil/farm_soil_nor_gl_1k.jpg
+Poly Haven texture	CC0	1008744	tex/farm_soil_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_soil/farm_soil_arm_1k.jpg
+Poly Haven texture	CC0	717703	tex/farm_furrows_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_diff_1k.jpg
+Poly Haven texture	CC0	1247756	tex/farm_furrows_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_nor_gl_1k.jpg
+Poly Haven texture	CC0	802555	tex/farm_furrows_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_arm_1k.jpg
+Poly Haven texture	CC0	1240441	tex/gravel_floor_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_diff_1k.jpg
+Poly Haven texture	CC0	1545680	tex/gravel_floor_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	1103127	tex/gravel_floor_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_arm_1k.jpg
+Poly Haven texture	CC0	880083	tex/asphalt_04_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_diff_1k.jpg
+Poly Haven texture	CC0	986045	tex/asphalt_04_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_nor_gl_1k.jpg
+Poly Haven texture	CC0	554776	tex/asphalt_04_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_arm_1k.jpg
+Poly Haven texture	CC0	697630	tex/clean_asphalt_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg
+Poly Haven texture	CC0	776360	tex/clean_asphalt_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_nor_gl_1k.jpg
+Poly Haven texture	CC0	760451	tex/clean_asphalt_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_arm_1k.jpg
+Poly Haven texture	CC0	1089617	tex/mossy_cobblestone_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_cobblestone/mossy_cobblestone_diff_1k.jpg
+Poly Haven texture	CC0	980112	tex/mossy_cobblestone_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_cobblestone/mossy_cobblestone_nor_gl_1k.jpg
+Poly Haven texture	CC0	715595	tex/mossy_cobblestone_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_cobblestone/mossy_cobblestone_arm_1k.jpg
+Poly Haven texture	CC0	772390	tex/stone_pavers_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_diff_1k.jpg
+Poly Haven texture	CC0	910668	tex/stone_pavers_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_nor_gl_1k.jpg
+Poly Haven texture	CC0	664699	tex/stone_pavers_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_arm_1k.jpg
+Poly Haven texture	CC0	868952	tex/ganges_river_pebbles_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ganges_river_pebbles/ganges_river_pebbles_diff_1k.jpg
+Poly Haven texture	CC0	1212799	tex/ganges_river_pebbles_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ganges_river_pebbles/ganges_river_pebbles_nor_gl_1k.jpg
+Poly Haven texture	CC0	802567	tex/ganges_river_pebbles_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ganges_river_pebbles/ganges_river_pebbles_arm_1k.jpg
+Poly Haven texture	CC0	820570	tex/clean_pebbles_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_pebbles/clean_pebbles_diff_1k.jpg
+Poly Haven texture	CC0	1417930	tex/clean_pebbles_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_pebbles/clean_pebbles_nor_gl_1k.jpg
+Poly Haven texture	CC0	993133	tex/clean_pebbles_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_pebbles/clean_pebbles_arm_1k.jpg
+Poly Haven texture	CC0	607643	tex/slate_floor_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor_02/slate_floor_02_diff_1k.jpg
+Poly Haven texture	CC0	341130	tex/slate_floor_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor_02/slate_floor_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	647688	tex/slate_floor_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor_02/slate_floor_02_arm_1k.jpg
+Poly Haven texture	CC0	911345	tex/stone_floor_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_floor/stone_floor_diff_1k.jpg
+Poly Haven texture	CC0	1045705	tex/stone_floor_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_floor/stone_floor_nor_gl_1k.jpg
+Poly Haven texture	CC0	600846	tex/stone_floor_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_floor/stone_floor_arm_1k.jpg
+Poly Haven texture	CC0	881510	tex/rocks_ground_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_02/rocks_ground_02_col_1k.jpg
+Poly Haven texture	CC0	1466816	tex/rocks_ground_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_02/rocks_ground_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	278244	tex/rocks_ground_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_02/rocks_ground_02_arm_1k.jpg
+Poly Haven texture	CC0	998966	tex/bark_willow_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_diff_1k.jpg
+Poly Haven texture	CC0	1358916	tex/bark_willow_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	951173	tex/bark_willow_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_arm_1k.jpg
+Poly Haven texture	CC0	659592	tex/bark_brown_02_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg
+Poly Haven texture	CC0	1015623	tex/bark_brown_02_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg
+Poly Haven texture	CC0	232742	tex/bark_brown_02_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_arm_1k.jpg
+Poly Haven texture	CC0	1936622	tex/jolcham_oak_bark_01_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_diff_1k.jpg
+Poly Haven texture	CC0	2691523	tex/jolcham_oak_bark_01_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_nor_gl_1k.jpg
+Poly Haven texture	CC0	1901069	tex/jolcham_oak_bark_01_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_arm_1k.jpg
+Poly Haven texture	CC0	835801	tex/rough_linen_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg
+Poly Haven texture	CC0	916843	tex/rough_linen_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg
+Poly Haven texture	CC0	1191393	tex/rough_linen_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_arm_1k.jpg
+Poly Haven texture	CC0	715554	tex/caban_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/caban/caban_diff_1k.jpg
+Poly Haven texture	CC0	616486	tex/caban_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/caban/caban_nor_gl_1k.jpg
+Poly Haven texture	CC0	1197680	tex/caban_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/caban/caban_arm_1k.jpg
+Poly Haven texture	CC0	942966	tex/poly_wool_herringbone_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_diff_1k.jpg
+Poly Haven texture	CC0	1045151	tex/poly_wool_herringbone_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_nor_gl_1k.jpg
+Poly Haven texture	CC0	1223522	tex/poly_wool_herringbone_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_arm_1k.jpg
+Poly Haven texture	CC0	1062404	tex/hessian_230_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_diff_1k.jpg
+Poly Haven texture	CC0	1030521	tex/hessian_230_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_nor_gl_1k.jpg
+Poly Haven texture	CC0	1139496	tex/hessian_230_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_arm_1k.jpg
+Poly Haven texture	CC0	735556	tex/velour_velvet_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_diff_1k.jpg
+Poly Haven texture	CC0	695985	tex/velour_velvet_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_nor_gl_1k.jpg
+Poly Haven texture	CC0	1128961	tex/velour_velvet_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_arm_1k.jpg
+Poly Haven texture	CC0	581799	tex/quatrefoil_jacquard_fabric_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_diff_1k.jpg
+Poly Haven texture	CC0	919702	tex/quatrefoil_jacquard_fabric_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_nor_gl_1k.jpg
+Poly Haven texture	CC0	1066053	tex/quatrefoil_jacquard_fabric_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_arm_1k.jpg
+Poly Haven texture	CC0	503348	tex/brown_leather_diff.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg
+Poly Haven texture	CC0	863280	tex/brown_leather_nor.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg
+Poly Haven texture	CC0	436931	tex/brown_leather_arm.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_arm_1k.jpg
+Poly Haven model	CC0	6673	models/wine_barrel_01/wine_barrel_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wine_barrel_01/wine_barrel_01_1k.gltf
+Poly Haven model	CC0	385912	models/wine_barrel_01/wine_barrel_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wine_barrel_01/wine_barrel_01.bin
+Poly Haven model	CC0	195980	models/wine_barrel_01/textures/wine_barrel_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_diff_1k.jpg
+Poly Haven model	CC0	172531	models/wine_barrel_01/textures/wine_barrel_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_arm_1k.jpg
+Poly Haven model	CC0	163587	models/wine_barrel_01/textures/wine_barrel_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_barrel_01/wine_barrel_01_nor_gl_1k.jpg
+Poly Haven model	CC0	4248	models/wooden_bucket_01/wooden_bucket_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bucket_01/wooden_bucket_01_1k.gltf
+Poly Haven model	CC0	777463	models/wooden_bucket_01/textures/wooden_bucket_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_arm_1k.jpg
+Poly Haven model	CC0	158408	models/wooden_bucket_01/wooden_bucket_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bucket_01/wooden_bucket_01.bin
+Poly Haven model	CC0	698083	models/wooden_bucket_01/textures/wooden_bucket_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_diff_1k.jpg
+Poly Haven model	CC0	693440	models/wooden_bucket_01/textures/wooden_bucket_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_nor_gl_1k.jpg
+Poly Haven model	CC0	5625	models/wooden_bucket_02/wooden_bucket_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bucket_02/wooden_bucket_02_1k.gltf
+Poly Haven model	CC0	756137	models/wooden_bucket_02/textures/wooden_bucket_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_nor_gl_1k.jpg
+Poly Haven model	CC0	648386	models/wooden_bucket_02/textures/wooden_bucket_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_diff_1k.jpg
+Poly Haven model	CC0	227128	models/wooden_bucket_02/wooden_bucket_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bucket_02/wooden_bucket_02.bin
+Poly Haven model	CC0	875674	models/wooden_bucket_02/textures/wooden_bucket_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_arm_1k.jpg
+Poly Haven model	CC0	2792	models/wicker_basket_01/wicker_basket_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_01/wicker_basket_01_1k.gltf
+Poly Haven model	CC0	874111	models/wicker_basket_01/textures/wicker_basket_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_arm_1k.jpg
+Poly Haven model	CC0	549218	models/wicker_basket_01/textures/wicker_basket_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_nor_gl_1k.jpg
+Poly Haven model	CC0	679110	models/wicker_basket_01/textures/wicker_basket_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_diff_1k.jpg
+Poly Haven model	CC0	624920	models/wicker_basket_01/wicker_basket_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_01/wicker_basket_01.bin
+Poly Haven model	CC0	4497	models/wicker_basket_02/wicker_basket_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_02/wicker_basket_02_1k.gltf
+Poly Haven model	CC0	1041220	models/wicker_basket_02/textures/wicker_basket_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_nor_gl_1k.jpg
+Poly Haven model	CC0	432572	models/wicker_basket_02/wicker_basket_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin
+Poly Haven model	CC0	718943	models/wicker_basket_02/textures/wicker_basket_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_arm_1k.jpg
+Poly Haven model	CC0	867277	models/wicker_basket_02/textures/wicker_basket_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_diff_1k.jpg
+Poly Haven model	CC0	9540	models/wooden_lantern_01/wooden_lantern_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_lantern_01/wooden_lantern_01_1k.gltf
+Poly Haven model	CC0	747945	models/wooden_lantern_01/textures/wooden_lantern_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_nor_gl_1k.jpg
+Poly Haven model	CC0	712250	models/wooden_lantern_01/textures/wooden_lantern_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_diff_1k.jpg
+Poly Haven model	CC0	216436	models/wooden_lantern_01/textures/wooden_lantern_01_glass_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_nor_gl_1k.jpg
+Poly Haven model	CC0	561615	models/wooden_lantern_01/textures/wooden_lantern_01_glass_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_arm_1k.jpg
+Poly Haven model	CC0	842111	models/wooden_lantern_01/textures/wooden_lantern_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_arm_1k.jpg
+Poly Haven model	CC0	410747	models/wooden_lantern_01/textures/wooden_lantern_01_glass_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_lantern_01/wooden_lantern_01_glass_diff_1k.jpg
+Poly Haven model	CC0	268136	models/wooden_lantern_01/wooden_lantern_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_lantern_01/wooden_lantern_01.bin
+Poly Haven model	CC0	14865	models/brass_candleholders/brass_candleholders.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_candleholders/brass_candleholders_1k.gltf
+Poly Haven model	CC0	866977	models/brass_candleholders/textures/brass_candleholders_03_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_arm_1k.jpg
+Poly Haven model	CC0	773357	models/brass_candleholders/textures/brass_candleholders_03_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_nor_gl_1k.jpg
+Poly Haven model	CC0	88579	models/brass_candleholders/textures/brass_candleholders_flame_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_flame_diff_1k.jpg
+Poly Haven model	CC0	175178	models/brass_candleholders/textures/brass_candleholders_candles_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_nor_gl_1k.jpg
+Poly Haven model	CC0	288769	models/brass_candleholders/textures/brass_candleholders_candles_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_arm_1k.jpg
+Poly Haven model	CC0	753959	models/brass_candleholders/textures/brass_candleholders_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_arm_1k.jpg
+Poly Haven model	CC0	942661	models/brass_candleholders/textures/brass_candleholders_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_diff_1k.jpg
+Poly Haven model	CC0	945596	models/brass_candleholders/textures/brass_candleholders_03_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_03_diff_1k.jpg
+Poly Haven model	CC0	627197	models/brass_candleholders/textures/brass_candleholders_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_nor_gl_1k.jpg
+Poly Haven model	CC0	672717	models/brass_candleholders/textures/brass_candleholders_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_nor_gl_1k.jpg
+Poly Haven model	CC0	983525	models/brass_candleholders/textures/brass_candleholders_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_02_diff_1k.jpg
+Poly Haven model	CC0	271273	models/brass_candleholders/textures/brass_candleholders_candles_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_candles_diff_1k.jpg
+Poly Haven model	CC0	908699	models/brass_candleholders/textures/brass_candleholders_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_candleholders/brass_candleholders_01_arm_1k.jpg
+Poly Haven model	CC0	1189088	models/brass_candleholders/brass_candleholders.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/brass_candleholders/brass_candleholders.bin
+Poly Haven model	CC0	10450	models/nettle_plant/nettle_plant.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/nettle_plant/nettle_plant_1k.gltf
+Poly Haven model	CC0	467172	models/nettle_plant/textures/nettle_plant_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/nettle_plant/nettle_plant_arm_1k.jpg
+Poly Haven model	CC0	654754	models/nettle_plant/textures/nettle_plant_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/nettle_plant/nettle_plant_nor_gl_1k.jpg
+Poly Haven model	CC0	388629	models/nettle_plant/textures/nettle_plant_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/nettle_plant/nettle_plant_diff_1k.jpg
+Poly Haven model	CC0	956560	models/nettle_plant/nettle_plant.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/nettle_plant/nettle_plant.bin
+Poly Haven model	CC0	2895	models/shrub_01/shrub_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_01/shrub_01_1k.gltf
+Poly Haven model	CC0	746497	models/shrub_01/textures/shrub_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_01/shrub_01_nor_gl_1k.jpg
+Poly Haven model	CC0	5239664	models/shrub_01/shrub_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_01/shrub_01.bin
+Poly Haven model	CC0	386309	models/shrub_01/textures/shrub_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_01/shrub_01_arm_1k.jpg
+Poly Haven model	CC0	502162	models/shrub_01/textures/shrub_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_01/shrub_01_diff_1k.jpg
+Poly Haven model	CC0	2882	models/shrub_04/shrub_04.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_04/shrub_04_1k.gltf
+Poly Haven model	CC0	449241	models/shrub_04/textures/shrub_04_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_nor_gl_1k.jpg
+Poly Haven model	CC0	373350	models/shrub_04/textures/shrub_04_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_diff_1k.jpg
+Poly Haven model	CC0	332957	models/shrub_04/textures/shrub_04_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_arm_1k.jpg
+Poly Haven model	CC0	749084	models/shrub_04/shrub_04.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_04/shrub_04.bin
+Poly Haven model	CC0	6899	models/fern_02/fern_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf
+Poly Haven model	CC0	280359	models/fern_02/textures/fern_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_arm_1k.jpg
+Poly Haven model	CC0	315705	models/fern_02/textures/fern_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_diff_1k.jpg
+Poly Haven model	CC0	367222	models/fern_02/textures/fern_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_nor_gl_1k.jpg
+Poly Haven model	CC0	176176	models/fern_02/fern_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin
+Poly Haven model	CC0	8915	models/dandelion_01/dandelion_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dandelion_01/dandelion_01_1k.gltf
+Poly Haven model	CC0	1676648	models/dandelion_01/dandelion_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dandelion_01/dandelion_01.bin
+Poly Haven model	CC0	495857	models/dandelion_01/textures/dandelion_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dandelion_01/dandelion_01_nor_gl_1k.jpg
+Poly Haven model	CC0	470035	models/dandelion_01/textures/dandelion_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dandelion_01/dandelion_01_diff_1k.jpg
+Poly Haven model	CC0	448489	models/dandelion_01/textures/dandelion_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dandelion_01/dandelion_01_arm_1k.jpg
+Poly Haven model	CC0	8770	models/celandine_01/celandine_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/celandine_01/celandine_01_1k.gltf
+Poly Haven model	CC0	410515	models/celandine_01/textures/celandine_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/celandine_01/celandine_01_nor_gl_1k.jpg
+Poly Haven model	CC0	398468	models/celandine_01/textures/celandine_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/celandine_01/celandine_01_diff_1k.jpg
+Poly Haven model	CC0	382047	models/celandine_01/textures/celandine_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/celandine_01/celandine_01_arm_1k.jpg
+Poly Haven model	CC0	325768	models/celandine_01/celandine_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/celandine_01/celandine_01.bin
+Poly Haven model	CC0	9128	models/weed_plant_02/weed_plant_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/weed_plant_02/weed_plant_02_1k.gltf
+Poly Haven model	CC0	679362	models/weed_plant_02/textures/weed_plant_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_nor_gl_1k.jpg
+Poly Haven model	CC0	457595	models/weed_plant_02/textures/weed_plant_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_diff_1k.jpg
+Poly Haven model	CC0	571490	models/weed_plant_02/textures/weed_plant_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_arm_1k.jpg
+Poly Haven model	CC0	330884	models/weed_plant_02/weed_plant_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/weed_plant_02/weed_plant_02.bin
+Poly Haven model	CC0	27110	models/grass_medium_01/grass_medium_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf
+Poly Haven model	CC0	956166	models/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_nor_gl_1k.jpg
+Poly Haven model	CC0	395673	models/grass_medium_01/textures/grass_medium_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_diff_1k.jpg
+Poly Haven model	CC0	679518	models/grass_medium_01/textures/grass_medium_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_arm_1k.jpg
+Poly Haven model	CC0	1006632	models/grass_medium_01/grass_medium_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_medium_01/grass_medium_01.bin
+Poly Haven model	CC0	8864	models/grass_medium_02/grass_medium_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_02/grass_medium_02_1k.gltf
+Poly Haven model	CC0	118146	models/grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg
+Poly Haven model	CC0	161235	models/grass_medium_02/textures/grass_medium_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg
+Poly Haven model	CC0	241181	models/grass_medium_02/textures/grass_medium_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg
+Poly Haven model	CC0	272048	models/grass_medium_02/grass_medium_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin
+Poly Haven model	CC0	32912	models/grass_bermuda_01/grass_bermuda_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_bermuda_01/grass_bermuda_01_1k.gltf
+Poly Haven model	CC0	709845	models/grass_bermuda_01/textures/grass_bermuda_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_nor_gl_1k.jpg
+Poly Haven model	CC0	175425	models/grass_bermuda_01/textures/grass_bermuda_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_diff_1k.jpg
+Poly Haven model	CC0	500088	models/grass_bermuda_01/textures/grass_bermuda_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_arm_1k.jpg
+Poly Haven model	CC0	32260	models/grass_bermuda_01/grass_bermuda_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin
+Poly Haven model	CC0	5844	models/dry_branches_medium_01/dry_branches_medium_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dry_branches_medium_01/dry_branches_medium_01_1k.gltf
+Poly Haven model	CC0	831180	models/dry_branches_medium_01/textures/dry_branches_medium_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_arm_1k.jpg
+Poly Haven model	CC0	778799	models/dry_branches_medium_01/textures/dry_branches_medium_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_diff_1k.jpg
+Poly Haven model	CC0	1170647	models/dry_branches_medium_01/textures/dry_branches_medium_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_nor_gl_1k.jpg
+Poly Haven model	CC0	465172	models/dry_branches_medium_01/dry_branches_medium_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dry_branches_medium_01/dry_branches_medium_01.bin
+Poly Haven model	CC0	2793	models/tree_stump_01/tree_stump_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_stump_01/tree_stump_01_1k.gltf
+Poly Haven model	CC0	965380	models/tree_stump_01/tree_stump_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tree_stump_01/tree_stump_01.bin
+Poly Haven model	CC0	907451	models/tree_stump_01/textures/tree_stump_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_stump_01/tree_stump_01_diff_1k.jpg
+Poly Haven model	CC0	1238404	models/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_stump_01/tree_stump_01_nor_gl_1k.jpg
+Poly Haven model	CC0	825646	models/tree_stump_01/textures/tree_stump_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_stump_01/tree_stump_01_arm_1k.jpg
+Poly Haven model	CC0	6429	models/street_lamp_02/street_lamp_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_02/street_lamp_02_1k.gltf
+Poly Haven model	CC0	303714	models/street_lamp_02/textures/street_lamp_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_diff_1k.jpg
+Poly Haven model	CC0	657710	models/street_lamp_02/textures/street_lamp_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_arm_1k.jpg
+Poly Haven model	CC0	530092	models/street_lamp_02/street_lamp_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_02/street_lamp_02.bin
+Poly Haven model	CC0	372301	models/street_lamp_02/textures/street_lamp_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_nor_gl_1k.jpg
+Poly Haven model	CC0	5099	models/wooden_picnic_table/wooden_picnic_table.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_picnic_table/wooden_picnic_table_1k.gltf
+Poly Haven model	CC0	747432	models/wooden_picnic_table/textures/wooden_picnic_table_top_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_arm_1k.jpg
+Poly Haven model	CC0	625681	models/wooden_picnic_table/textures/wooden_picnic_table_top_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_nor_gl_1k.jpg
+Poly Haven model	CC0	279116	models/wooden_picnic_table/wooden_picnic_table.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_picnic_table/wooden_picnic_table.bin
+Poly Haven model	CC0	699984	models/wooden_picnic_table/textures/wooden_picnic_table_bottom_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_arm_1k.jpg
+Poly Haven model	CC0	722582	models/wooden_picnic_table/textures/wooden_picnic_table_top_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_diff_1k.jpg
+Poly Haven model	CC0	548315	models/wooden_picnic_table/textures/wooden_picnic_table_bottom_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_nor_gl_1k.jpg
+Poly Haven model	CC0	680087	models/wooden_picnic_table/textures/wooden_picnic_table_bottom_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_diff_1k.jpg
+Poly Haven model	CC0	2835	models/painted_wooden_bench/painted_wooden_bench.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf
+Poly Haven model	CC0	545216	models/painted_wooden_bench/textures/painted_wooden_bench_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_diff_1k.jpg
+Poly Haven model	CC0	830104	models/painted_wooden_bench/textures/painted_wooden_bench_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_nor_gl_1k.jpg
+Poly Haven model	CC0	586040	models/painted_wooden_bench/textures/painted_wooden_bench_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_arm_1k.jpg
+Poly Haven model	CC0	25444	models/painted_wooden_bench/painted_wooden_bench.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_bench/painted_wooden_bench.bin
+Poly Haven model	CC0	18481	models/moss_01/moss_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/moss_01/moss_01_1k.gltf
+Poly Haven model	CC0	388925	models/moss_01/textures/moss_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/moss_01/moss_01_nor_gl_1k.jpg
+Poly Haven model	CC0	170297	models/moss_01/textures/moss_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/moss_01/moss_01_diff_1k.jpg
+Poly Haven model	CC0	336140	models/moss_01/textures/moss_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/moss_01/moss_01_arm_1k.jpg
+Poly Haven model	CC0	7260	models/moss_01/moss_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/moss_01/moss_01.bin
+Poly Haven model	CC0	9987	models/rock_moss_set_01/rock_moss_set_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf
+Poly Haven model	CC0	209975	models/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_nor_gl_1k.jpg
+Poly Haven model	CC0	1466380	models/rock_moss_set_01/rock_moss_set_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin
+Poly Haven model	CC0	82624	models/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_rough_1k.jpg
+Poly Haven model	CC0	168099	models/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg
+Poly Haven model	CC0	6111	models/large_castle_door/large_castle_door.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/large_castle_door/large_castle_door_1k.gltf
+Poly Haven model	CC0	422436	models/large_castle_door/large_castle_door.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/large_castle_door/large_castle_door.bin
+Poly Haven model	CC0	1023095	models/large_castle_door/textures/large_castle_door_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/large_castle_door/large_castle_door_nor_gl_1k.jpg
+Poly Haven model	CC0	1016111	models/large_castle_door/textures/large_castle_door_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/large_castle_door/large_castle_door_arm_1k.jpg
+Poly Haven model	CC0	803253	models/large_castle_door/textures/large_castle_door_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/large_castle_door/large_castle_door_diff_1k.jpg
+Poly Haven model	CC0	6826	models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_1k.gltf
+Poly Haven model	CC0	43095	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_nor_gl_1k.jpg
+Poly Haven model	CC0	179920	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_arm_1k.jpg
+Poly Haven model	CC0	201642	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_arm_1k.jpg
+Poly Haven model	CC0	151897	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_diff_1k.jpg
+Poly Haven model	CC0	456856	models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/outdoor_table_chair_set_01/outdoor_table_chair_set_01.bin
+Poly Haven model	CC0	46772	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg
+Poly Haven model	CC0	155372	models/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_diff_1k.jpg
+Poly Haven model	CC0	2692	models/WoodenTable_02/WoodenTable_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_02/WoodenTable_02_1k.gltf
+Poly Haven model	CC0	157036	models/WoodenTable_02/textures/WoodenTable_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_arm_1k.jpg
+Poly Haven model	CC0	149799	models/WoodenTable_02/textures/WoodenTable_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_nor_gl_1k.jpg
+Poly Haven model	CC0	49564	models/WoodenTable_02/WoodenTable_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WoodenTable_02/WoodenTable_02.bin
+Poly Haven model	CC0	144218	models/WoodenTable_02/textures/WoodenTable_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_02/WoodenTable_02_diff_1k.jpg
+Poly Haven model	CC0	2687	models/wooden_table_02/wooden_table_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_table_02/wooden_table_02_1k.gltf
+Poly Haven model	CC0	178379	models/wooden_table_02/textures/wooden_table_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_diff_1k.jpg
+Poly Haven model	CC0	122129	models/wooden_table_02/textures/wooden_table_02_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_nor_gl_1k.jpg
+Poly Haven model	CC0	7576	models/wooden_table_02/wooden_table_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin
+Poly Haven model	CC0	174545	models/wooden_table_02/textures/wooden_table_02_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_arm_1k.jpg
+Poly Haven model	CC0	2842	models/folding_wooden_stool/folding_wooden_stool.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/folding_wooden_stool/folding_wooden_stool_1k.gltf
+Poly Haven model	CC0	726559	models/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_nor_gl_1k.jpg
+Poly Haven model	CC0	193016	models/folding_wooden_stool/folding_wooden_stool.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/folding_wooden_stool/folding_wooden_stool.bin
+Poly Haven model	CC0	661939	models/folding_wooden_stool/textures/folding_wooden_stool_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_diff_1k.jpg
+Poly Haven model	CC0	683576	models/folding_wooden_stool/textures/folding_wooden_stool_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/folding_wooden_stool/folding_wooden_stool_arm_1k.jpg
+Poly Haven model	CC0	5612	models/wooden_crate_01/wooden_crate_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf
+Poly Haven model	CC0	711292	models/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg
+Poly Haven model	CC0	594076	models/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg
+Poly Haven model	CC0	189408	models/wooden_crate_01/wooden_crate_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin
+Poly Haven model	CC0	776699	models/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg
+Poly Haven model	CC0	8584	models/treasure_chest/treasure_chest.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/treasure_chest/treasure_chest_1k.gltf
+Poly Haven model	CC0	958484	models/treasure_chest/textures/treasure_chest_arm_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/treasure_chest/treasure_chest_arm_1k.jpg
+Poly Haven model	CC0	812089	models/treasure_chest/textures/treasure_chest_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/treasure_chest/treasure_chest_diff_1k.jpg
+Poly Haven model	CC0	893221	models/treasure_chest/textures/treasure_chest_nor_gl_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/treasure_chest/treasure_chest_nor_gl_1k.jpg
+Poly Haven model	CC0	2811372	models/treasure_chest/treasure_chest.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/treasure_chest/treasure_chest.bin
+Poly Haven sky	CC0	16949123	hdri/overcast_soil_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/overcast_soil_puresky_4k.hdr
+Poly Haven sky	CC0	16256019	hdri/snow_field_2_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/snow_field_2_puresky_4k.hdr
+Poly Haven sky	CC0	12968721	hdri/kloppenheim_01_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_01_puresky_4k.hdr
+Poly Haven sky	CC0	17976514	hdri/qwantani_dusk_2_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_dusk_2_puresky_4k.hdr
+Poly Haven sky	CC0	19262308	hdri/qwantani_moonrise_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_moonrise_puresky_4k.hdr
+Poly Haven sky	CC0	17420114	hdri/belfast_sunset_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/belfast_sunset_puresky_4k.hdr
+Poly Haven sky	CC0	17385661	hdri/kloppenheim_06_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_06_puresky_4k.hdr
+Poly Haven sky	CC0	20674857	hdri/kloofendal_48d_partly_cloudy_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_48d_partly_cloudy_puresky_4k.hdr
+Poly Haven sky	CC0	21248671	hdri/sunflowers_puresky.hdr	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/sunflowers_puresky_4k.hdr
+Rocketbox animal	MIT	218032	rb/Bird_Chicken_Brown_01/Export/Bird_Chicken_Brown_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Chicken_Brown_01/Export/Bird_Chicken_Brown_01.fbx
+Rocketbox animal	MIT	3146267	rb/Bird_Chicken_Brown_01/Textures/chicken_brown_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Chicken_Brown_01/Textures/chicken_brown_color.tga
+Rocketbox animal	MIT	149664	rb/Bird_Duck_Female_01/Export/Bird_Duck_Female_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Duck_Female_01/Export/Bird_Duck_Female_01.fbx
+Rocketbox animal	MIT	3146267	rb/Bird_Duck_Female_01/Textures/duck_female_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Duck_Female_01/Textures/duck_female_color.tga
+Rocketbox animal	MIT	149664	rb/Bird_Duck_Male_01/Export/Bird_Duck_Male_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Duck_Male_01/Export/Bird_Duck_Male_01.fbx
+Rocketbox animal	MIT	3146267	rb/Bird_Duck_Male_01/Textures/duck_male_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Duck_Male_01/Textures/duck_male_color.tga
+Rocketbox animal	MIT	158912	rb/Bird_Goose_White_01/Export/Bird_Goose_White_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Goose_White_01/Export/Bird_Goose_White_01.fbx
+Rocketbox animal	MIT	3146267	rb/Bird_Goose_White_01/Textures/goose_white_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Bird_Goose_White_01/Textures/goose_white_color.tga
+Rocketbox animal	MIT	343232	rb/Cow_Brown_01/Export/Cow_Brown_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Cow_Brown_01/Export/Cow_Brown_01.fbx
+Rocketbox animal	MIT	12583451	rb/Cow_Brown_01/Textures/cow_brown_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Cow_Brown_01/Textures/cow_brown_color.tga
+Rocketbox animal	MIT	335984	rb/Dog_Beagle_01/Export/Dog_Beagle_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Dog_Beagle_01/Export/Dog_Beagle_01.fbx
+Rocketbox animal	MIT	12582956	rb/Dog_Beagle_01/Textures/beagle_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Dog_Beagle_01/Textures/beagle_color.tga
+Rocketbox animal	MIT	288336	rb/Dog_GermanShepard_01/Export/Dog_GermanShepard_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Dog_GermanShepard_01/Export/Dog_GermanShepard_01.fbx
+Rocketbox animal	MIT	12582956	rb/Dog_GermanShepard_01/Textures/shepherd_dog_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Dog_GermanShepard_01/Textures/shepherd_dog_color.tga
+Rocketbox animal	MIT	393024	rb/Horse_Brown_01/Export/Horse_Brown_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_Brown_01/Export/Horse_Brown_01.fbx
+Rocketbox animal	MIT	12583451	rb/Horse_Brown_01/Textures/horse_brown_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_Brown_01/Textures/horse_brown_color.tga
+Rocketbox animal	MIT	490128	rb/Horse_Brown_Saddle_01/Export/Horse_Brown_Saddle_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_Brown_Saddle_01/Export/Horse_Brown_Saddle_01.fbx
+Rocketbox animal	MIT	12583451	rb/Horse_Brown_Saddle_01/Textures/horse_brown_saddle_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_Brown_Saddle_01/Textures/horse_brown_saddle_color.tga
+Rocketbox animal	MIT	786476	rb/Horse_Brown_Saddle_01/Textures/horse_reins_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_Brown_Saddle_01/Textures/horse_reins_color.tga
+Rocketbox animal	MIT	489584	rb/Horse_LightBrown_Saddle_01/Export/Horse_LightBrown_Saddle_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_LightBrown_Saddle_01/Export/Horse_LightBrown_Saddle_01.fbx
+Rocketbox animal	MIT	12583451	rb/Horse_LightBrown_Saddle_01/Textures/horse_lightbrown_saddle_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_LightBrown_Saddle_01/Textures/horse_lightbrown_saddle_color.tga
+Rocketbox animal	MIT	786476	rb/Horse_LightBrown_Saddle_01/Textures/horse_reins_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Horse_LightBrown_Saddle_01/Textures/horse_reins_color.tga
+Rocketbox animal	MIT	228768	rb/Pig_Pink_01/Export/Pig_Pink_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Pig_Pink_01/Export/Pig_Pink_01.fbx
+Rocketbox animal	MIT	12583451	rb/Pig_Pink_01/Textures/Pig_pink_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Pig_Pink_01/Textures/Pig_pink_color.tga
+Rocketbox animal	MIT	271712	rb/Sheep_White_01/Export/Sheep_White_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Sheep_White_01/Export/Sheep_White_01.fbx
+Rocketbox animal	MIT	12583451	rb/Sheep_White_01/Textures/sheep_white_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animals/Sheep_White_01/Textures/sheep_white_color.tga
+Rocketbox motion	MIT	3015536	rb/anim/all_animations_max_motextr_static/f_cheer_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_cheer_01.max.fbx
+Rocketbox motion	MIT	1513040	rb/anim/all_animations_max_motextr_static/f_cheer_03.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_cheer_03.max.fbx
+Rocketbox motion	MIT	3088480	rb/anim/all_animations_max_motextr_static/f_claphands_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_claphands_01.max.fbx
+Rocketbox motion	MIT	5017600	rb/anim/all_animations_max_motextr_static/f_drink_idle.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_drink_idle.max.fbx
+Rocketbox motion	MIT	2499584	rb/anim/all_animations_max_motextr_static/f_gestic_laugh_low.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_laugh_low.max.fbx
+Rocketbox motion	MIT	3817248	rb/anim/all_animations_max_motextr_static/f_gestic_listen_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_listen_neutral_01.max.fbx
+Rocketbox motion	MIT	3850304	rb/anim/all_animations_max_motextr_static/f_gestic_listen_sad_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_listen_sad_01.max.fbx
+Rocketbox motion	MIT	4761664	rb/anim/all_animations_max_motextr_static/f_gestic_talk_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_talk_neutral_01.max.fbx
+Rocketbox motion	MIT	4802192	rb/anim/all_animations_max_motextr_static/f_gestic_talk_relaxed_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_talk_relaxed_01.max.fbx
+Rocketbox motion	MIT	1379504	rb/anim/all_animations_max_motextr_static/f_idle_breathe_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_idle_breathe_01.max.fbx
+Rocketbox motion	MIT	1617760	rb/anim/all_animations_max_motextr_static/f_idle_look_around_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_idle_look_around_01.max.fbx
+Rocketbox motion	MIT	2959360	rb/anim/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx
+Rocketbox motion	MIT	2335264	rb/anim/all_animations_max_motextr_static/f_idle_neutral_02.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_02.max.fbx
+Rocketbox motion	MIT	3058816	rb/anim/all_animations_max_motextr_static/f_idle_neutral_03.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_03.max.fbx
+Rocketbox motion	MIT	5562720	rb/anim/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx
+Rocketbox motion	MIT	2420880	rb/anim/all_animations_max_motextr_static/f_take_picture.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_take_picture.max.fbx
+Rocketbox motion	MIT	1839824	rb/anim/all_animations_max_motextr_static/f_wave_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/f_wave_01.max.fbx
+Rocketbox motion	MIT	4390576	rb/anim/all_animations_max_motextr_static/m_cheer_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_cheer_01.max.fbx
+Rocketbox motion	MIT	1788592	rb/anim/all_animations_max_motextr_static/m_cheer_03.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_cheer_03.max.fbx
+Rocketbox motion	MIT	2133184	rb/anim/all_animations_max_motextr_static/m_claphands_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_claphands_01.max.fbx
+Rocketbox motion	MIT	2106496	rb/anim/all_animations_max_motextr_static/m_crouch_idle.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_crouch_idle.max.fbx
+Rocketbox motion	MIT	3925376	rb/anim/all_animations_max_motextr_static/m_dancing_neutral.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_dancing_neutral.max.fbx
+Rocketbox motion	MIT	5229184	rb/anim/all_animations_max_motextr_static/m_drink_idle.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_drink_idle.max.fbx
+Rocketbox motion	MIT	2402608	rb/anim/all_animations_max_motextr_static/m_gestic_laugh_low.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_laugh_low.max.fbx
+Rocketbox motion	MIT	5445056	rb/anim/all_animations_max_motextr_static/m_gestic_listen_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_listen_neutral_01.max.fbx
+Rocketbox motion	MIT	5498288	rb/anim/all_animations_max_motextr_static/m_gestic_listen_sad_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_listen_sad_01.max.fbx
+Rocketbox motion	MIT	5977648	rb/anim/all_animations_max_motextr_static/m_gestic_talk_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_01.max.fbx
+Rocketbox motion	MIT	5511856	rb/anim/all_animations_max_motextr_static/m_gestic_talk_relaxed_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_relaxed_01.max.fbx
+Rocketbox motion	MIT	1397280	rb/anim/all_animations_max_motextr_static/m_idle_breathe_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_breathe_01.max.fbx
+Rocketbox motion	MIT	1651456	rb/anim/all_animations_max_motextr_static/m_idle_look_around_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_look_around_01.max.fbx
+Rocketbox motion	MIT	2418544	rb/anim/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx
+Rocketbox motion	MIT	2938656	rb/anim/all_animations_max_motextr_static/m_idle_neutral_02.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_02.max.fbx
+Rocketbox motion	MIT	5466800	rb/anim/all_animations_max_motextr_static/m_idle_neutral_03.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_03.max.fbx
+Rocketbox motion	MIT	1617360	rb/anim/all_animations_max_motextr_static/m_idle_shake_leg_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_idle_shake_leg_01.max.fbx
+Rocketbox motion	MIT	5868640	rb/anim/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx
+Rocketbox motion	MIT	1969648	rb/anim/all_animations_max_motextr_static/m_take_picture.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_take_picture.max.fbx
+Rocketbox motion	MIT	1424016	rb/anim/all_animations_max_motextr_static/m_wave_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_wave_01.max.fbx
+Rocketbox motion	MIT	2477312	rb/anim/all_animations_max_motextr_static/m_work_mid.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_static/m_work_mid.max.fbx
+Rocketbox motion	MIT	877504	rb/anim/all_animations_max_motextr_xy/f_run_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/f_run_neutral_01.max.fbx
+Rocketbox motion	MIT	993792	rb/anim/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx
+Rocketbox motion	MIT	1003600	rb/anim/all_animations_max_motextr_xy/f_walk_neutral_02.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral_02.max.fbx
+Rocketbox motion	MIT	1075504	rb/anim/all_animations_max_motextr_xy/f_walk_slow_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_slow_01.max.fbx
+Rocketbox motion	MIT	1048576	rb/anim/all_animations_max_motextr_xy/f_walk_stroll_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_stroll_01.max.fbx
+Rocketbox motion	MIT	868752	rb/anim/all_animations_max_motextr_xy/m_run_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_run_neutral_01.max.fbx
+Rocketbox motion	MIT	994336	rb/anim/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx
+Rocketbox motion	MIT	958640	rb/anim/all_animations_max_motextr_xy/m_walk_neutral_02.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_02.max.fbx
+Rocketbox motion	MIT	1066224	rb/anim/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx
+Rocketbox motion	MIT	1012240	rb/anim/all_animations_max_motextr_xy/m_walk_slow_02.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_slow_02.max.fbx
+Rocketbox motion	MIT	1093264	rb/anim/all_animations_max_motextr_xy/m_walk_stroll_01.max.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_stroll_01.max.fbx
+Rocketbox person	MIT	609152	rb/Female_Adult_01/Export/Female_Adult_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Export/Female_Adult_01.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_01/Textures/f001_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_01/Textures/f001_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_01/Textures/f001_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_01/Textures/f001_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_01/Textures/f001_head_normal_wrinkle.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_normal_wrinkle.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_01/Textures/f001_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_opacity_color.tga
+Rocketbox person	MIT	580800	rb/Female_Adult_02/Export/Female_Adult_02.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Export/Female_Adult_02.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_02/Textures/f002_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_02/Textures/f002_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_02/Textures/f002_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_02/Textures/f002_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_head_normal.tga
+Rocketbox person	MIT	4194348	rb/Female_Adult_02/Textures/f002_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_opacity_color.tga
+Rocketbox person	MIT	635552	rb/Female_Adult_04/Export/Female_Adult_04.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Export/Female_Adult_04.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_04/Textures/f004_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_04/Textures/f004_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_04/Textures/f004_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_04/Textures/f004_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_04/Textures/f004_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_opacity_color.tga
+Rocketbox person	MIT	594160	rb/Female_Adult_05/Export/Female_Adult_05.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Export/Female_Adult_05.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_05/Textures/f005_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_05/Textures/f005_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_05/Textures/f005_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_05/Textures/f005_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_05/Textures/f005_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_opacity_color.tga
+Rocketbox person	MIT	591744	rb/Female_Adult_07/Export/Female_Adult_07.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Export/Female_Adult_07.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_07/Textures/f007_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_07/Textures/f007_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_07/Textures/f007_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_07/Textures/f007_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_07/Textures/f007_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_opacity_color.tga
+Rocketbox person	MIT	594640	rb/Female_Adult_08/Export/Female_Adult_08.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Export/Female_Adult_08.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_08/Textures/f008_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Textures/f008_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_08/Textures/f008_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Textures/f008_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_08/Textures/f008_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Textures/f008_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_08/Textures/f008_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Textures/f008_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_08/Textures/f008_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_08/Textures/f008_opacity_color.tga
+Rocketbox person	MIT	611632	rb/Female_Adult_09/Export/Female_Adult_09.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Export/Female_Adult_09.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_09/Textures/f009_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_09/Textures/f009_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_09/Textures/f009_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_09/Textures/f009_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_09/Textures/f009_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_opacity_color.tga
+Rocketbox person	MIT	612192	rb/Female_Adult_11/Export/Female_Adult_11.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Export/Female_Adult_11.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_11/Textures/f011_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_11/Textures/f011_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_11/Textures/f011_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_11/Textures/f011_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_11/Textures/f011_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_opacity_color.tga
+Rocketbox person	MIT	651088	rb/Female_Adult_15/Export/Female_Adult_15.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Export/Female_Adult_15.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_15/Textures/f018_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Textures/f018_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_15/Textures/f018_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Textures/f018_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_15/Textures/f018_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Textures/f018_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_15/Textures/f018_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Textures/f018_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Female_Adult_15/Textures/f018_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_15/Textures/f018_opacity_color.tga
+Rocketbox person	MIT	593440	rb/Female_Adult_17/Export/Female_Adult_17.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Export/Female_Adult_17.fbx
+Rocketbox person	MIT	12582956	rb/Female_Adult_17/Textures/f006_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_17/Textures/f006_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_17/Textures/f006_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Adult_17/Textures/f006_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_head_normal.tga
+Rocketbox person	MIT	4194348	rb/Female_Adult_17/Textures/f006_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Female_Adult_17/Textures/f006_opacity_color.tga
+Rocketbox person	MIT	539920	rb/Male_Adult_02/Export/Male_Adult_02.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Export/Male_Adult_02.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_02/Textures/m003_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_02/Textures/m003_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_02/Textures/m003_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_02/Textures/m003_head_normal - wr.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_head_normal - wr.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_02/Textures/m003_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_02/Textures/m003_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_opacity_color.tga
+Rocketbox person	MIT	513728	rb/Male_Adult_03/Export/Male_Adult_03.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_03/Textures/m004_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_03/Textures/m004_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_03/Textures/m004_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_03/Textures/m004_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_normal.tga
+Rocketbox person	MIT	8388652	rb/Male_Adult_03/Textures/m004_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_opacity_color.tga
+Rocketbox person	MIT	571296	rb/Male_Adult_04/Export/Male_Adult_04.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Export/Male_Adult_04.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_04/Textures/m006_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_04/Textures/m006_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_04/Textures/m006_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_04/Textures/m006_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_04/Textures/m006_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_opacity_color.tga
+Rocketbox person	MIT	536496	rb/Male_Adult_05/Export/Male_Adult_05.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Export/Male_Adult_05.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_05/Textures/m009_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_05/Textures/m009_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_05/Textures/m009_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_05/Textures/m009_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_05/Textures/m009_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_opacity_color.tga
+Rocketbox person	MIT	548576	rb/Male_Adult_06/Export/Male_Adult_06.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Export/Male_Adult_06.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_06/Textures/m011_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_06/Textures/m011_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_06/Textures/m011_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_06/Textures/m011_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_06/Textures/m011_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_06/Textures/m011_opacity_color.tga
+Rocketbox person	MIT	516064	rb/Male_Adult_07/Export/Male_Adult_07.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Export/Male_Adult_07.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_07/Textures/m013_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_07/Textures/m013_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_07/Textures/m013_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_07/Textures/m013_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_07/Textures/m013_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_opacity_color.tga
+Rocketbox person	MIT	508784	rb/Male_Adult_08/Export/Male_Adult_08.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Export/Male_Adult_08.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_08/Textures/m014_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_08/Textures/m014_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_08/Textures/m014_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_08/Textures/m014_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Male_Adult_08/Textures/m014_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_opacity_color.tga
+Rocketbox person	MIT	541104	rb/Male_Adult_10/Export/Male_Adult_10.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Export/Male_Adult_10.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_10/Textures/m024_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_10/Textures/m024_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_10/Textures/m024_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_10/Textures/m024_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_normal.tga
+Rocketbox person	MIT	4194348	rb/Male_Adult_10/Textures/m024_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_opacity_color.tga
+Rocketbox person	MIT	487776	rb/Male_Adult_12/Export/Male_Adult_12.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_12/Export/Male_Adult_12.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_12/Textures/m007_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_12/Textures/m007_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_12/Textures/m007_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_12/Textures/m007_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_normal.tga
+Rocketbox person	MIT	494816	rb/Male_Adult_13/Export/Male_Adult_13.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_13/Export/Male_Adult_13.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_13/Textures/m010_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_13/Textures/m010_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_13/Textures/m010_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_13/Textures/m010_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_13/Textures/m010_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_13/Textures/m010_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_13/Textures/m010_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_13/Textures/m010_head_normal.tga
+Rocketbox person	MIT	486032	rb/Male_Adult_14/Export/Male_Adult_14.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_14/Export/Male_Adult_14.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_14/Textures/m012_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_14/Textures/m012_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_14/Textures/m012_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_14/Textures/m012_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_normal.tga
+Rocketbox person	MIT	531664	rb/Male_Adult_16/Export/Male_Adult_16.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_16/Export/Male_Adult_16.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_16/Textures/m019_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_16/Textures/m019_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_16/Textures/m019_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_16/Textures/m019_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_head_normal.tga
+Rocketbox person	MIT	519408	rb/Male_Adult_20/Export/Male_Adult_20.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20.fbx
+Rocketbox person	MIT	12582956	rb/Male_Adult_20/Textures/m027_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_20/Textures/m027_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_20/Textures/m027_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Adult_20/Textures/m027_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_normal.tga
+Rocketbox person	MIT	521968	rb/Female_Child_01/Export/Female_Child_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_01/Export/Female_Child_01.fbx
+Rocketbox person	MIT	12582956	rb/Female_Child_01/Textures/cf001_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_01/Textures/cf001_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_01/Textures/cf001_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_01/Textures/cf001_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_01/Textures/cf001_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_01/Textures/cf001_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_01/Textures/cf001_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_01/Textures/cf001_head_normal.tga
+Rocketbox person	MIT	519088	rb/Female_Child_02/Export/Female_Child_02.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_02/Export/Female_Child_02.fbx
+Rocketbox person	MIT	12582956	rb/Female_Child_02/Textures/cf011_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_02/Textures/cf011_body_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_02/Textures/cf011_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_02/Textures/cf011_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_02/Textures/cf011_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_02/Textures/cf011_head_color.tga
+Rocketbox person	MIT	12582956	rb/Female_Child_02/Textures/cf011_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Female_Child_02/Textures/cf011_head_normal.tga
+Rocketbox person	MIT	506912	rb/Male_Child_01/Export/Male_Child_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_01/Export/Male_Child_01.fbx
+Rocketbox person	MIT	12582956	rb/Male_Child_01/Textures/cm001_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_01/Textures/cm001_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_01/Textures/cm001_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_01/Textures/cm001_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_01/Textures/cm001_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_01/Textures/cm001_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_01/Textures/cm001_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_01/Textures/cm001_head_normal.tga
+Rocketbox person	MIT	538256	rb/Male_Child_02/Export/Male_Child_02.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_02/Export/Male_Child_02.fbx
+Rocketbox person	MIT	12582956	rb/Male_Child_02/Textures/cm012_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_02/Textures/cm012_body_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_02/Textures/cm012_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_02/Textures/cm012_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_02/Textures/cm012_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_02/Textures/cm012_head_color.tga
+Rocketbox person	MIT	12582956	rb/Male_Child_02/Textures/cm012_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Children/Male_Child_02/Textures/cm012_head_normal.tga
+Rocketbox person	MIT	596000	rb/Fire_Male_01/Export/Fire_Male_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Export/Fire_Male_01.fbx
+Rocketbox person	MIT	12582956	rb/Fire_Male_01/Textures/m138_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_body_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_01/Textures/m138_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_01/Textures/m138_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_head_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_01/Textures/m138_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_head_normal.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_01/Textures/m138_helmet_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_helmet_color.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_01/Textures/m138_helmet_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_01/Textures/m138_helmet_normal.tga
+Rocketbox person	MIT	555040	rb/Fire_Male_05/Export/Fire_Male_05.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Export/Fire_Male_05.fbx
+Rocketbox person	MIT	12582956	rb/Fire_Male_05/Textures/m136_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_body_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_05/Textures/m136_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_05/Textures/m136_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_head_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_05/Textures/m136_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_head_normal.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_05/Textures/m136_helmet_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_helmet_color.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_05/Textures/m136_helmet_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_helmet_normal.tga
+Rocketbox person	MIT	1048620	rb/Fire_Male_05/Textures/m136_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_opacity_color.tga
+Rocketbox person	MIT	786476	rb/Fire_Male_05/Textures/m136_opacity_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_05/Textures/m136_opacity_normal.tga
+Rocketbox person	MIT	807456	rb/Fire_Male_07/Export/Fire_Male_07.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Export/Fire_Male_07.fbx
+Rocketbox person	MIT	12582956	rb/Fire_Male_07/Textures/m139_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_body_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_07/Textures/m139_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_body_normal.tga
+Rocketbox person	MIT	786476	rb/Fire_Male_07/Textures/m139_flashlight_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_flashlight_color.tga
+Rocketbox person	MIT	786476	rb/Fire_Male_07/Textures/m139_flashlight_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_flashlight_normal.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_07/Textures/m139_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_head_color.tga
+Rocketbox person	MIT	12582956	rb/Fire_Male_07/Textures/m139_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_head_normal.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_07/Textures/m139_helmet_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_helmet_color.tga
+Rocketbox person	MIT	3145772	rb/Fire_Male_07/Textures/m139_helmet_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_helmet_normal.tga
+Rocketbox person	MIT	6291500	rb/Fire_Male_07/Textures/m139_mask_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_mask_color.tga
+Rocketbox person	MIT	6291500	rb/Fire_Male_07/Textures/m139_mask_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_mask_normal.tga
+Rocketbox person	MIT	1048620	rb/Fire_Male_07/Textures/m139_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_opacity_color.tga
+Rocketbox person	MIT	786476	rb/Fire_Male_07/Textures/m139_opacity_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Fire_Male_07/Textures/m139_opacity_normal.tga
+Rocketbox person	MIT	517152	rb/Gardener_Male_01/Export/Gardener_Male_01.fbx	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Export/Gardener_Male_01.fbx
+Rocketbox person	MIT	12582956	rb/Gardener_Male_01/Textures/m106_body_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Textures/m106_body_color.tga
+Rocketbox person	MIT	12582956	rb/Gardener_Male_01/Textures/m106_body_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Textures/m106_body_normal.tga
+Rocketbox person	MIT	12582956	rb/Gardener_Male_01/Textures/m106_head_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Textures/m106_head_color.tga
+Rocketbox person	MIT	12582956	rb/Gardener_Male_01/Textures/m106_head_normal.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Textures/m106_head_normal.tga
+Rocketbox person	MIT	16777260	rb/Gardener_Male_01/Textures/m106_opacity_color.tga	https://github.com/microsoft/Microsoft-Rocketbox/raw/master/Assets/Avatars/Professions/Gardener_Male_01/Textures/m106_opacity_color.tga

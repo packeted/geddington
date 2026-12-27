@@ -1,0 +1,10 @@
+node_modules/
+work/
+assets/
+data/raw/
+ref/
+shots/
+.DS_Store
+francis/
+dist/
+site/data/*-data.json

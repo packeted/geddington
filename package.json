@@ -1,0 +1,25 @@
+{
+ "name": "geddington",
+ "version": "1.0.0",
+ "description": "Geddington through time: a walkable 3D village in 1290, 1294, 1944 and 2026",
+ "scripts": {
+  "start": "node tools/serve.mjs",
+  "build": "node tools/pack.mjs dist",
+  "deploy": "cf deploy ./dist",
+  "preview": "cf previews deploy ./dist"
+ },
+ "keywords": [],
+ "author": "",
+ "license": "MIT",
+ "type": "module",
+ "dependencies": {
+  "geotiff": "^3.0.5",
+  "meshoptimizer": "^1.3.0",
+  "sharp": "^0.35.6",
+  "three": "^0.187.0"
+ },
+ "private": true,
+ "devDependencies": {
+  "cf": "^1.4.0"
+ }
+}
