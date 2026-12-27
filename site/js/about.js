@@ -18,6 +18,7 @@ export const SOURCES = [
     ['Surfaces and skies: Poly Haven, CC0', 'https://polyhaven.com/license'],
     ['People and animals: Microsoft Rocketbox, MIT licence, re-dressed for each year', 'https://github.com/microsoft/Microsoft-Rocketbox'],
     ['3D engine: three.js, MIT licence', 'https://github.com/mrdoob/three.js'],
+    ['Lighter shapes for distant things: meshoptimizer, MIT licence', 'https://github.com/zeux/meshoptimizer'],
     ['Lettering: Alegreya, SIL Open Font Licence', 'https://fonts.google.com/specimen/Alegreya']]],
   ['Old maps', 'Ordnance Survey six-inch maps, sheet Northamptonshire XXV.NE. Read on the National Library of Scotland’s website. No map image is shown here.', [
     ['Surveyed 1884, published 1885', 'https://maps.nls.uk/view/101574832'], ['Revised 1899, published 1901', 'https://maps.nls.uk/view/101574829'], ['Revised 1923, published 1927', 'https://maps.nls.uk/view/101574826'], ['Revised 1950, published 1952', 'https://maps.nls.uk/view/101574823']]],

@@ -1,0 +1,33 @@
+// Drive the page as a phone would: touch, a sharp screen, a slower processor.
+//   node phone.mjs <profileDir> <url> <outDir> <script.json|-> [w] [h] [pixels per point] [processor slow-down]
+// Steps may also hold { "touch": [[id, x, y], ...] } to put fingers down or move them, and { "touch": [] } to lift them.
+// script: [{ "eval": "js", "wait": ms, "shot": "name" }, ...]; the page sets window.__ready when loaded.
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
+const [,, prof, url, outDir, scriptArg, W='390', H='844', D='3', SLOW='1'] = process.argv;
+const steps = JSON.parse(scriptArg === '-' ? fs.readFileSync(0, 'utf8') : fs.readFileSync(scriptArg, 'utf8'));
+const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new', '--autoplay-policy=no-user-gesture-required', '--remote-debugging-port=0', `--user-data-dir=${prof}`, '--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--no-first-run', '--mute-audio', '--hide-scrollbars', '--force-device-scale-factor=1', `--window-size=${W},${H}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+for (const q of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(q, () => { chrome.kill(); process.exit(1); }); // never leave a browser behind
+const ws = await new Promise((ok, no) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/DevTools listening on (ws:\S+)/); if (m) ok(m[1]); }); setTimeout(() => no(new Error('chrome did not start: ' + b)), 20000); });
+const port = new URL(ws).port; const tabs = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json(); const sock = new WebSocket(tabs.find(t => t.type === 'page').webSocketDebuggerUrl);
+await new Promise(r => sock.onopen = r); let id = 0; const pend = new Map(); const logs = [];
+sock.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id) { pend.get(d.id)?.(d); pend.delete(d.id); return; }
+  if (d.method === 'Runtime.consoleAPICalled') logs.push(d.params.type + ': ' + d.params.args.map(a => a.value ?? a.description ?? '').join(' '));
+  if (d.method === 'Runtime.exceptionThrown') logs.push('EXCEPTION: ' + (d.params.exceptionDetails.exception?.description || d.params.exceptionDetails.text));
+  if (d.method === 'Log.entryAdded') logs.push(d.params.entry.level + ': ' + d.params.entry.text + ' ' + (d.params.entry.url || '')); };
+const send = (method, params = {}) => new Promise(r => { const i = ++id; pend.set(i, r); sock.send(JSON.stringify({ id: i, method, params })); });
+const ev = async (e) => { const r = await send('Runtime.evaluate', { expression: e, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) logs.push('EVAL: ' + (r.result.exceptionDetails.exception?.description || r.result.exceptionDetails.text)); return r.result?.result?.value; };
+const sleep = ms => new Promise(r => setTimeout(r, ms)); const flush = () => { const seen = {}; for (const l of logs.splice(0)) { const k = l.slice(0, 1600); seen[k] = (seen[k] || 0) + 1; } for (const k in seen) console.log((seen[k] > 1 ? `(${seen[k]}x) ` : '') + k); };
+try {
+  await send('Page.enable'); await send('Runtime.enable'); await send('Log.enable'); await send('Emulation.setDeviceMetricsOverride', { width: +W, height: +H, deviceScaleFactor: +D, mobile: true, screenWidth: +W, screenHeight: +H }); await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
+  await send('Emulation.setUserAgentOverride', { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1', platform: 'iPhone' }); if (+SLOW > 1) await send('Emulation.setCPUThrottlingRate', { rate: +SLOW }); let down = [];
+  if (process.env.PROF) { await send('Profiler.enable'); await send('Profiler.setSamplingInterval', { interval: 500 }); await send('Profiler.start'); } const t0 = Date.now(); await send('Page.navigate', { url }); let ready = false;
+  for (let i = 0; i < 900 && !ready; i++) { await sleep(100); ready = await ev('!!window.__ready'); if (logs.some(l => l.startsWith('EXCEPTION')) && i > 60) break; }
+  console.log(ready ? `ready in ${((Date.now() - t0) / 1000).toFixed(1)}s` : 'NOT READY'); flush();
+  fs.mkdirSync(outDir, { recursive: true });
+  // PROF=1: which functions the time went on while the page got ready, by themselves and with all they call
+  if (process.env.PROF) { const { nodes: N, samples: S, timeDeltas: T } = (await send('Profiler.stop')).result.profile, by = new Map(N.map(n => [n.id, n])), up = new Map(), self = {}, all = {}; for (const n of N) for (const c of n.children || []) up.set(c, n.id); const nm = (n) => `${n.callFrame.functionName || '-'} ${n.callFrame.url.split('/').pop()}:${n.callFrame.lineNumber + 1}:${n.callFrame.columnNumber}`; S.forEach((id, i) => { const k = nm(by.get(id)), seen = new Set(); self[k] = (self[k] || 0) + T[i]; for (let p = id; p; p = up.get(p)) { const q = nm(by.get(p)); if (!seen.has(q)) { seen.add(q); all[q] = (all[q] || 0) + T[i]; } } }); for (const [t, o] of [['itself', self], ['with calls', all]]) console.log(t, Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, +process.env.PROF || 30).map(([k, v]) => `\n  ${(v / 1e3).toFixed(0).padStart(6)} ms  ${k}`).join('')); }
+  for (const s of steps) { if (s.gc) { await send('HeapProfiler.collectGarbage'); const h = await send('Runtime.getHeapUsage'); console.log('heap', Object.entries(h.result).map(([k, v]) => k + ' ' + Math.round(v / 1e6)).join(', ')); } if (s.eval) { const v = await ev(s.eval); if (v !== undefined && v !== null) console.log('=', typeof v === 'object' ? JSON.stringify(v) : v); } if (s.touch) { const p = s.touch.map(([id, x, y]) => ({ id, x, y })), more = p.length > down.length, less = p.length < down.length; await send('Input.dispatchTouchEvent', { type: more ? 'touchStart' : less ? 'touchEnd' : 'touchMove', touchPoints: p }); down = p; } if (s.size) await send('Emulation.setDeviceMetricsOverride', { width: s.size[0], height: s.size[1], deviceScaleFactor: +D, mobile: true, screenWidth: s.size[0], screenHeight: s.size[1] });
+    if (s.wait) await sleep(s.wait);
+    if (s.shot) { const r = await send('Page.captureScreenshot', { format: 'png' }); const f = `${outDir}/${s.shot}.png`; fs.writeFileSync(f, Buffer.from(r.result.data, 'base64')); execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '88', f, '--out', f.replace('.png', '.jpg')], { stdio: 'ignore' }); fs.unlinkSync(f); console.log('shot', f.replace('.png', '.jpg')); } flush(); }
+} finally { chrome.kill(); }
+process.exit(0);

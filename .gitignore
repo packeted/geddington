@@ -8,4 +8,5 @@ shots/
 francis/
 dist/
 site/data/*-data.json
+site/data/fig/
 .cloudflare/
