@@ -6,6 +6,7 @@ export const ABOUT = [
   'Buildings stand where OpenStreetMap puts them, and their heights come from a laser survey of the ground. For how they look, we used listed building records, photographs and Google Street View. Street View was only looked at. None of its pictures are used here, and nothing was measured from it.',
   'Where the evidence runs out we made a reasoned guess, and the labels say so. The people are stock figures dressed for each year. None is meant to be anyone real.'
 ];
+export const TODAY = ['To learn more about Geddington today, visit ', ['geddington.net', 'https://geddington.net/'], '.'];
 export const HELP = [
   'This is an open source project. The code, and the scripts that built the village, are on GitHub. The code is free to reuse under the MIT licence. The map, people and surfaces keep their own licences, listed below.',
   'Suggestions are very welcome. If you know the village and something looks wrong, please tell us. A date, a correction or a memory helps as much as code does. Open an issue to suggest something, or send a pull request to change it yourself.'
