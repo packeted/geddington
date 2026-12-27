@@ -1,6 +1,6 @@
 # Geddington through time
 
-See it at [northamptonshire.org](https://northamptonshire.org).
+See it at https://geddington.northamptonshire.org
 
 A village in Northamptonshire to walk around in 1290, 1294, 1944 and 2026, with guided sequences showing how the Eleanor Cross and the bridge were built, and Boughton House and its park to the south as a fifth place. Plain ES modules and three.js; no framework.
 
@@ -18,9 +18,7 @@ npm start         # http://localhost:8135/
 
 Cloudflare Workers Builds watches this repository. Every change to `main` is built with `npm run build` and deployed with `npm run deploy`. Other branches and pull requests are not built there: preview builds are off, because anyone can send a pull request to a public repository. To see a change before it is merged, run it on your own computer as above.
 
-northants.com, www.northants.com and northants.org redirect to northamptonshire.org. Those rules live in Cloudflare, under each domain's Redirect Rules.
-
-The Worker's name and domain are in `cloudflare.config.ts`.
+The hosting settings are in `cloudflare.config.ts`.
 
 ## What is where
 

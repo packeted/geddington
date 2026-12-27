@@ -1,17 +1,14 @@
-import { defineConfig, triggers } from "cf/config";
+import { defineConfig } from "cf/config";
 
 // A plain static site: `npm run build` fills dist/, `npm run deploy` uploads it.
-// Routes answer before the DNS records' own addresses are ever contacted, so the
-// records for these two names only need to exist and be proxied.
+// Cloudflare looks after the DNS record and certificate for the name in `domains`.
+// northamptonshire.org and www redirect there by a rule kept in Cloudflare.
 export default defineConfig({
   worker: {
     name: "northamptonshire",
     compatibilityDate: "2026-12-26",
-    triggers: [
-      triggers.fetch({ pattern: "northamptonshire.org/*", zone: "northamptonshire.org" }),
-      triggers.fetch({ pattern: "www.northamptonshire.org/*", zone: "northamptonshire.org" }),
-    ],
-    // Only the domain serves the site; the spare workers.dev address is switched off.
+    domains: ["geddington.northamptonshire.org"],
+    // Only that name serves the site; the spare workers.dev address is switched off.
     workersDev: false,
   },
 });
