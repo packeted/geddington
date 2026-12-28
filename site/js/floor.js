@@ -1,5 +1,5 @@
 // Where feet go: ground, pavement, the Cross steps, the bridge, the church floor. And what stops you walking through walls.
-import { TURN } from './cross.js'; import { screens } from './pins.js'; import { onBridge, BR, CH, LO } from './landmarks.js'; import { RB, onRoadBridge } from './roadbridge.js'; import { DV, toDove, doveWalls } from './west.js'; import { layout, TOW, towerY } from './nave.js'; import { deck, hold, within } from './rooms.js'; import { toHouse, fromHouse } from './boughton.js'; import { HOUSE_Y } from './park.js'; import { sin, cos, hypot, abs, max, min, floor, clamp, PI, atan2 } from './util.js';
+import { TURN } from './cross.js'; import { screens } from './pins.js'; import { onBridge, BR, CH, LO } from './landmarks.js'; import { RB, onRoadBridge } from './roadbridge.js'; import { DV, toDove, doveWalls } from './west.js'; import { layout, TOW, towerY } from './nave.js'; import { RM, deck, hold, within } from './rooms.js'; import { toHouse, fromHouse } from './boughton.js'; import { HOUSE_Y } from './park.js'; import { sin, cos, hypot, abs, max, min, floor, clamp, PI, atan2 } from './util.js';
 const cc = cos(CH.a), cs = sin(CH.a);
 const wp = (u) => u < 11.8 ? u : 11.8 + (u - 11.8) * .638, wi = (u) => u < 11.8 ? u : 11.8 + (u - 11.8) / .638; // the chancel's length, set from the laser survey
 export const toChurch = (x, z) => { const u = x - CH.x, v = z - CH.z; return [wi(u * cc + v * cs), -u * cs + v * cc]; };
@@ -27,6 +27,8 @@ export class Floor {
   inDove(x, z) { if (this.w.park || !this.dove.length || hypot(x - DV.x, z - DV.z) > 12) return 0; const [u, v] = toDove(x, z), W = DV.w / 2; if (abs(u) > DV.l / 2 + .2 || abs(v) > W + 1) return 0; if (v > W - DV.t - .5) return DV.doors.some(d => abs(u - d + DV.l / 2) < .5) ? 2 : 0; return abs(v) < W - .3 && abs(u) < DV.l / 2 - .3 ? 1 : 0; }
   /** Height of the floor under a point. y is where the feet are now, so the bridge has an over and an under. */
   /** Inside the great house, on whichever floor. */
+  /** The name of the room you are in, or nothing outdoors. The state rooms are upstairs, over the covered walk. */
+  room(x, z, y) { if (!this.w.park) return this.inChurch(x, z) ? 'church' : ''; const [u, v] = toHouse(x, z), h = y - HOUSE_Y; for (const k in RM) { const r = RM[k]; if (u > r[0] - .3 && u < r[2] + .3 && v > r[1] - .3 && v < r[3] + .3 && (k[0] !== 's' || k === 'stair' || h > 4.5)) return k; } return ''; }
   inHouse(x, z, y) { if (!this.w.park) return false; const [u, v] = toHouse(x, z); return deck(u, v, y - HOUSE_Y) != null; }
   y(x, z, y) {
     if (this.w.park) { const [u, v] = toHouse(x, z), h = deck(u, v, y == null ? null : y - HOUSE_Y); if (h != null) return HOUSE_Y + h; }

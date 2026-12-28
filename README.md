@@ -2,7 +2,7 @@
 
 See it at https://geddington.northamptonshire.org
 
-A village in Northamptonshire to walk around in 1290, 1294, 1944 and 2026, with guided sequences showing how the Eleanor Cross and the bridge were built, and Boughton House and its park to the south as a fifth place. Plain ES modules and three.js; no framework.
+A village in Northamptonshire to walk around in 1290, 1294, 1944 and 2026, with guided sequences showing how the Eleanor Cross and the bridge were built, and Boughton House and its park to the south as a fifth place, with rooms you can walk into and guided films: a flight over the grounds in a wartime B-17, the gardens as they were in 1712, how the house grew, and a tour of the rooms. Plain ES modules and three.js; no framework.
 
 It was created using Anthropic's Opus 5.6. Suggestions and contributions are welcome: open an issue, or send a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) says how.
 
