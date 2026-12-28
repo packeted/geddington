@@ -136,7 +136,7 @@ const bendy = (P, n = 3) => { while (n--) { const o = [P[0]]; for (let i = 0; i 
 /** A few people inside the church, going about their own business. */
 function within(L, era) {
   const P = (id, x, z, X, Z, clip) => { const a = fromChurch(x, z), b = fromChurch(X, Z); return L.person(id, a[0], a[1], { y: L.floor.y(a[0], a[1]), yaw: atan2(b[0] - a[0], b[1] - a[1]), clip }); };
-  if (era === 1294) { P('priest', 12.5, .1, 16, 0, 'mpray'); P('vw1', 9.3, -4.9, 11, -5.4, 'fkneel'); P('vm2', 8.7, -5.9, 11, -5.4, 'midle2'); P('vw2', -8.4, 3.9, -8.9, 4.75, 'fidle2'); }
+  if (era === 1294) { P('priest', 12.5, .1, 16, 0, 'mpray'); P('vw1', 9.3, -4.9, 11, -5.4, 'fkneel'); P('vm2', 8.7, -5.9, 11, -5.4, 'midle2'); P('vw2', -7.7, .95, -8.6, 0, 'fidle2'); }
   if (era === 1944) { P('ew3', 5.6, 5.0, 12, 5.0, 'fkneel'); P('em2', 1.4, .1, 8, 0, 'midle3'); P('ew1', -.2, .35, 3, 0, 'fidle'); }
   if (era === 2026) { P('x9', -.6, -5.0, -2.2, -3.6, 'mphoto'); P('x5', .5, -5.6, -2.2, -3.8, 'fidle3'); P('x2', -7.4, -5.0, -7.0, -6.4, 'ftalk'); P('x10', -6.5, -4.9, -7.4, -5.2, 'mlisten'); P('x3', 1.0, .25, 8, 0, 'fidle2'); P('xc3', .4, -.45, 8, 0, 'fidle'); }
 }
