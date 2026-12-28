@@ -55,6 +55,8 @@ export class UI {
   spot(at, cam) { const dot = $('#note').firstElementChild, v = this.nv ??= cam.position.clone(); let X = null, Y = 0; if (at) { v.set(...at).project(cam); if (v.z < 1 && v.z > -1 && Math.abs(v.x) < .98 && Math.abs(v.y) < .96) { X = (v.x * .5 + .5) * innerWidth; Y = (.5 - v.y * .5) * innerHeight; } } dot.hidden = X == null; if (X != null) { dot.style.width = 0; dot.style.transform = `translate(${X.toFixed(1)}px,${Y.toFixed(1)}px)`; } }
   mode(m) { document.body.dataset.mode = m; $('#title').inert = m !== 'title'; $('#hud').inert = m === 'title'; }
   ready() { $('#load').hidden = true; for (const b of document.querySelectorAll('#title button')) b.disabled = false; $('#title').classList.add('ok'); }
+  /** The village is drawn: let the still picture that stood in for it go. */
+  lift(calm) { const c = $('#cover'); if (!c) return; c.style.opacity = 0; setTimeout(() => c.remove(), calm ? 60 : 1300); }
   progress(k, t) { $('#bar').style.width = (k * 100).toFixed(1) + '%'; $('#loadt').textContent = t; }
   year(y) { this.y = y; const Y = YEARS[y] || BUILT[y]; $('#yr').textContent = Y.yr || y; $('#day').textContent = Y.day; for (const b of document.querySelectorAll('#years [data-year]')) b.setAttribute('aria-pressed', +b.dataset.year === y); }
   pace(k) { for (const b of document.querySelectorAll('[data-pace]')) b.setAttribute('aria-pressed', +b.dataset.pace === k); this.pk = k; const s = $('#bspeed'), n = ['Walk', 'Run', 'Zoom']; s.textContent = n[k]; s.dataset.k = k; s.setAttribute('aria-label', `Speed: ${n[k]}. Tap for ${n[(k + 1) % 3]}`); }
