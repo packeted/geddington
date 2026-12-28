@@ -19,7 +19,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms)); const flush = () => { c
 try {
   await send('Page.enable'); await send('Runtime.enable'); await send('Log.enable'); await send('Emulation.setDeviceMetricsOverride', { width: +W, height: +H, deviceScaleFactor: 1, mobile: false });
   const t0 = Date.now(); await send('Page.navigate', { url }); let ready = false;
-  for (let i = 0; i < 900 && !ready; i++) { await sleep(100); ready = await ev('!!window.__ready'); if (logs.some(l => l.startsWith('EXCEPTION')) && i > 60) break; }
+  for (let i = 0; i < 900 && !ready; i++) { await sleep(100); ready = await ev('!!window.__ready'); if (logs.some(l => l.startsWith('EXCEPTION')) && i > 20) break; }
   console.log(ready ? `ready in ${((Date.now() - t0) / 1000).toFixed(1)}s` : 'NOT READY'); flush();
   fs.mkdirSync(outDir, { recursive: true });
   for (const s of steps) { if (s.eval) { const v = await ev(s.eval); if (v !== undefined && v !== null) console.log('=', typeof v === 'object' ? JSON.stringify(v) : v); } if (s.wait) await sleep(s.wait);
