@@ -1,11 +1,11 @@
-// The main road keeps moving: cars at a steady thirty, on the left, slowing for one another and for anybody in the way.
+// The main roads keep moving: cars at a steady thirty in the village and about fifty past the park, on the left, slowing for one another and for anybody in the way.
 import { CAR_L } from './cars.js'; import { smoothLine } from './life.js'; import { hypot, atan2, max, min, abs, clamp } from './util.js';
 /** The A43 from north to south as one line, put together from the map's pieces. */
 export function mainRoad(roads) { const R = roads.filter(r => r.k === 'primary' && r.L.length > 1).map(r => r.L.slice()), at = (p, q) => hypot(p[0] - q[0], p[1] - q[1]) < .5; let P = R.reduce((a, b) => min(b[0][1], b.at(-1)[1]) < min(a[0][1], a.at(-1)[1]) ? b : a); R.splice(R.indexOf(P), 1); P = P[0][1] > P.at(-1)[1] ? P.slice().reverse() : P.slice(); for (let go = 1; go;) { go = 0; for (const L of R) { const e = P.at(-1), f = at(L[0], e) ? L : at(L.at(-1), e) ? L.slice().reverse() : null; if (f) { P.push(...f.slice(1)); R.splice(R.indexOf(L), 1); go = 1; break; } } } return P; }
 /** The painted ground ends about 510 m north and south of the Cross, and the traffic with it. */
 const clip = (P, Z = 508) => { const O = []; for (let i = 0; i < P.length; i++) { const a = P[i - 1], b = P[i]; if (a) for (const e of [-Z, Z]) if ((a[1] - e) * (b[1] - e) < 0) { const t = (e - a[1]) / (b[1] - a[1]); O.push([a[0] + (b[0] - a[0]) * t, e]); } if (abs(b[1]) < Z) O.push(b); } return O; };
-export function traffic(L, kinds, { v0 = 12.6, gap = [34, 120] } = {}) {
-  const r = L.r, line = smoothLine(clip(mainRoad(L.world.v.roads)), 2), n = line.n, y = (x, z) => L.floor.y(x, z), lanes = [1, -1].map(d => ({ d, v0: v0 * r.r(.94, 1.06), C: [] })); let k = 0;
+export function traffic(L, kinds, { v0 = 12.6, gap = [34, 120], road } = {}) {
+  const r = L.r, line = road || smoothLine(clip(mainRoad(L.world.v.roads)), 2), n = line.n, y = (x, z) => L.floor.y(x, z), lanes = [1, -1].map(d => ({ d, v0: v0 * r.r(.94, 1.06), C: [] })); let k = 0;
   for (const l of lanes) for (let s = r.r(0, 60); s < n - 30; s += r.r(...gap)) { const kind = kinds[k++ % kinds.length], len = kind.startsWith('car') ? CAR_L[+kind.split(':')[2]] : kind === 'jeep' ? 1.7 : 3.4; l.C.push({ s, v: l.v0, len, m: L.mover(kind, {}) }); }
   const set = (l, c) => { const s = l.d > 0 ? c.s : n - c.s, p = line.at(clamp(s, .1, n - .1)), dx = p[2] * l.d, dz = p[3] * l.d, a = 1.8, m = c.m; m.x = p[0] + dz * a; m.z = p[1] - dx * a; const yaw = atan2(dx, dz), f = y(m.x + dx * 1.3, m.z + dz * 1.3), b = y(m.x - dx * 1.3, m.z - dz * 1.3); if (c.yaw == null) c.yaw = yaw; m.yaw = yaw; m.y = (f + b) / 2; m.tilt = -atan2(f - b, 2.6); m.dx = dx; m.dz = dz; };
   for (const l of lanes) for (const c of l.C) set(l, c);
