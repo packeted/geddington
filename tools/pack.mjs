@@ -3,6 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { ship } from './
 ship();
 const put = (f) => { const t = path.join(D, f); fs.mkdirSync(path.dirname(t), { recursive: true }); fs.copyFileSync(path.join(S, f), t); out.push([f, fs.statSync(t).size]); };
 put('index.html'); put('icon.png'); put('card.jpg'); if (fs.existsSync(S + '/_headers')) put('_headers'); for (const f of fs.readdirSync(S + '/js')) if (f.endsWith('.js') && !skip.test(f)) put('js/' + f); for (const f of fs.readdirSync(S + '/js/vendor')) put('js/vendor/' + f); for (const f of fs.readdirSync(S + '/data')) if (/\.json$/.test(f)) put('data/' + f); for (const f of fs.readdirSync(S + '/data/fig')) put('data/fig/' + f);
+for (const f of fs.readdirSync(S + '/cover')) if (f.endsWith('.webp')) put('cover/' + f);
 if (fs.existsSync(S + '/snd')) for (const f of fs.readdirSync(S + '/snd')) if (/\.(mp4|json)$/.test(f)) put('snd/' + f);
 const people = fs.readFileSync(S + '/data/people.json', 'utf8'), all = fs.readdirSync(S + '/tex').filter(f => f.includes('.')), used = all.filter(f => !/^sky_(cloud|moon|overcast|snow|sunset)\./.test(f) && (!/^p_/.test(f) || f === 'p_rooms.webp' || people.includes(f.slice(2, -5).replace(/_n$/, '')))); for (const f of used) { put('tex/' + f); if (fs.existsSync(`${S}/tex/m/${f}`)) put('tex/m/' + f); }
 console.log(out.length, 'files', (out.reduce((a, b) => a + b[1], 0) / 1e6).toFixed(1), 'MB; left out', all.filter(f => !used.includes(f)).join(' ') || 'none'); if (fs.existsSync('work')) fs.writeFileSync('work/dist.json', JSON.stringify(out.map(o => o[0])));

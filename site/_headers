@@ -7,3 +7,6 @@
 
 /snd/*
   Cache-Control: public, max-age=86400
+
+/cover/*
+  Cache-Control: public, max-age=86400
