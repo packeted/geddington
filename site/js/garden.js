@@ -1,5 +1,5 @@
 // The planted and laid-out parts of Boughton: forecourt lawns, terrace steps, hedges, borders, the rose garden, the walled gardens and the great fountain. Places are in house measure (u east, v south) unless said.
-import * as K from './bhparts.js'; import { HS, fromHouse } from './boughton.js'; import { GT, WALL, gateway, gardenWall, railings, whiteGate, dower, coach, DOW, CO } from './yard.js'; import { climber } from './square.js'; import { sin, cos, PI, TAU, max, min, abs, lerp, hypot, round, rng, sqrt, atan2 } from './util.js';
+import * as K from './bhparts.js'; import { HS, fromHouse } from './boughton.js'; import { GT, WALL, gateway, gardenWall, railings, whiteGate, dower, coach, DOW, CO } from './yard.js'; import { sin, cos, PI, TAU, max, min, abs, lerp, hypot, round, rng, sqrt, atan2 } from './util.js';
 const { stone, mould, wood, lead, iron, block } = K; const RUB = [2.1, 2.2, 2.25];
 /** Half the width of the egg-shaped lawn in the court, by how far south you are. */
 const EGG = { u: 28.25, v: -4.6, a: 9.4, b: 9.6 }; const egg = (v) => { const t = (v - EGG.v) / EGG.b; return abs(t) >= 1 ? 0 : EGG.a * sqrt(1 - t * t) * (1 - .13 * t); };
@@ -44,8 +44,9 @@ export function court(m, gy, solid) {
   { const N = 44, P = Array.from({ length: N + 1 }, (_, i) => { const t = i / N * TAU, v = EGG.v - cos(t) * EGG.b * .9999, h = egg(v); return [EGG.u + (sin(t) < 0 ? -h : h), v]; }); lip(m, P, gy); for (const [a, b, c, d] of [[-1.7, -15.6, 12.2, -1.6], [44.3, -15.6, 58.6, -1.6]]) lip(m, [[a, b], [c, b], [c, d], [a, d], [a, b]], gy); lip(m, [[-1.4, -27.9], [54, -27.9], [54, -20.5], [-1.4, -20.5], [-1.4, -27.9]], gy); }
   // Shrubs clipped against the house and beside the stables' arch
   for (const [u, v, k] of [[-1.5, 1.2, 1], [-1.4, 5, 2], [-1.5, 9, 3], [58.2, 2, 4], [58.3, 6, 5], [58.2, 10, 6]]) topiary(m, u + (u < 0 ? -.4 : .5), gy(u, v), v, BALL(.95), { seed: k, n: 700 }); for (const s of [1, -1]) for (const [d, h] of [[4.0, 2.4], [6.3, 1.7]]) topiary(m, 115.3, gy(115.3, -2), -2.1 + s * d, CONE(.72, h), { seed: d * 3 + s, n: 800 });
-  m.at(0, gy(96, 24), 0); dower(m); coach(m); m.pop(); for (const b of [...DOW, CO]) solid((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, (b[2] - b[0]) / 2, (b[3] - b[1]) / 2, b[4]);
 }
+/** The Dower House, and the coach house behind it. */
+export function dowers(m, gy, solid) { m.at(0, gy(96, 24), 0); dower(m); coach(m); m.pop(); for (const b of [...DOW, CO]) solid((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, (b[2] - b[0]) / 2, (b[3] - b[1]) / 2, b[4]); }
 /** West side: gravel walk, steps down with lead urns at the head, white seats, low clipped hedges at the south. */
 export function west(m, gy, solid) {
   mould(m, .93); const V0 = 27, V1 = 37, U = -10.9; for (let i = 0; i < 8; i++) m.box(U - (i + 1) * .36, -1.5, V0, U - i * .36 + .03, .05 - i * .135, V1, 'b'); for (const v of [V0 - .55, V1]) { stone(m); m.box(U - 3.1, -1.5, v, U + .7, .46, v + .55, 'b'); mould(m); m.box(U - 3.2, .46, v - .07, U + .8, .6, v + .62); solid(U - 1.2, v + .27, 1.95, .35, .7); } for (const v of [V0 - .9, V1 + .9]) { urnOn(m, U + 1.3, gy(U + 1.3, v), v, { h: 1.15, pb: 1, seed: v }); solid(U + 1.3, v, .42, .42, 2); } for (const v of [24, 40]) { m.at(-9.7, gy(-9.7, v), v, PI / 2); bench(m); m.pop(); solid(-9.7, v, .35, .95, .9); }
@@ -54,7 +55,7 @@ export function west(m, gy, solid) {
   for (const [P, w, h, s] of [[[[-7.5, 79], [-31, 70.5]], 1.1, .8, 2], [[[-.8, 79], [10, 79]], 1.1, .8, 3], [[[-5.9, 81], [-3.2, 238]], .8, .6, 4], [[[-2.2, 81], [.6, 238]], .8, .6, 5]]) { hedge(m, P, w, h, gy, { seed: s, n: s > 3 ? 30 : 100 }); } solid(-19.3, 74.8, 12.5, .5, .8, .345);
   for (const [u, v] of [[-22, 58], [-34, 30], [-34, 8], [-22, -4]]) { urnOn(m, u, gy(u, v), v, { h: .8, seed: u + v }); solid(u, v, .42, .42, 1.6); }
   // Roses and wisteria trained against the west front, clear of the windows
-  for (const [u, v, w, h] of [[-.05, 3.1, .7, 5.6], [-.05, 8.8, .7, 6.2]]) { m.at(u, 0, v, -PI / 2); climber(m, -w, w, .2, h, 700, v * 5); m.pop(); }
+
 }
 /** The rose garden south of the house: ring beds round a sundial, white seats, lavender. */
 export function roses(m, gy, solid) {
