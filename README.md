@@ -24,6 +24,7 @@ The hosting settings are in `cloudflare.config.ts`.
 
 - `site/` the page, its code (`js/`), surfaces (`tex/`) and packed models (`data/`)
 - `tools/` scripts that made the data from the sources, and `pack.mjs`, which builds `dist/`
+- `tools/art.mjs` puts together the pictures, carpets and painted stone for the rooms at Boughton (`tools/art/`). The old paintings are public domain files from Wikimedia Commons, listed on the About page; it looks for them in `ref/pd/`, which is not in the repository, and draws a simple stand-in for any it can’t find
 - `tools/phone.mjs` opens the page as a phone would, with touches, and takes pictures. Please try a change on a small screen as well as a large one
 
 Raw downloads, reference pictures and test output are not in the repository. Every source and its licence is listed on the page itself, under About (`site/js/about.js`).
