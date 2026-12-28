@@ -1,6 +1,8 @@
 # Geddington through time
 
-See it at https://geddington.northamptonshire.org
+See it at https://northamptonshire.org/geddington/
+
+> **Work has moved.** Since 28 December 2026 Geddington has been developed together with the other [historical and virtual worlds of Northamptonshire](https://northamptonshire.org/), in a repository of their own. This copy stays here so that anyone can read and reuse the code. Changes made here no longer reach the website by themselves. Corrections and suggestions are still welcome as issues.
 
 A village in Northamptonshire to walk around in 1290, 1294, 1944 and 2026, with guided sequences showing how the Eleanor Cross and the bridge were built, and Boughton House and its park to the south as a fifth place, with rooms you can walk into and guided films: a flight over the grounds in a wartime B-17, the gardens as they were in 1712, how the house grew, and a tour of the rooms. Plain ES modules and three.js; no framework.
 
@@ -16,9 +18,7 @@ npm start         # http://localhost:8135/
 
 ## Publish
 
-Cloudflare Workers Builds watches this repository. Every change to `main` is built with `npm run build` and deployed with `npm run deploy`. Other branches and pull requests are not built there: preview builds are off, because anyone can send a pull request to a public repository. To see a change before it is merged, run it on your own computer as above.
-
-The hosting settings are in `cloudflare.config.ts`.
+This repository no longer publishes the website. `cloudflare.config.ts` is kept as an example of the settings it used.
 
 ## What is where
 
